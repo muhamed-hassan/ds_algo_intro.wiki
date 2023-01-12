@@ -23,3 +23,4 @@
   - [Structures](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Structures)
 
 * [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) Basics
+  - Just follow the given curriculum via accredited professors in a LEGAL university which is controlled via a Government worldwide and do their given lab-exercise besides following-up with their fellow teaching assistants 
