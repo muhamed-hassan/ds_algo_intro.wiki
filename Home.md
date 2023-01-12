@@ -10,6 +10,7 @@
   - [Flow of control](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control)
     - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Conditionals)
     - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Loops_(iterations))
+  - [Standard Input/Output streams Library](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/IO)
   - [Arrays](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Arrays)
   - [Pointers](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Pointers)
   - [Functions](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Statements/Functions)
