@@ -1,0 +1,9 @@
+# Resources:
+
+* [RAM](https://en.wikipedia.org/wiki/Random-access_memory) space
+
+* [CPU](https://en.wikipedia.org/wiki/Central_processing_unit) time
+
+* [Disk](https://en.wikipedia.org/wiki/Hard_disk_drive) space
+
+* [Network](https://en.wikipedia.org/wiki/Computer_network) usage (IO calls over network as their number and size)
