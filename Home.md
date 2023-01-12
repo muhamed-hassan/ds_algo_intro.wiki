@@ -11,7 +11,7 @@
     - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Conditionals)
     - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Loops_(iterations))
   - Arrays
-  - Pointers
+  - [Pointers](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Pointers)
   - [Functions](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Statements/Functions)
   - [Structures](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Structures)
 
