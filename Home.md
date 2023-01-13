@@ -4,7 +4,7 @@
 
 * [Code::Blocks](https://en.wikipedia.org/wiki/Code::Blocks) (`codeblocks-VERSIONmingw-setup.exe`: Download Type for Windows OS 64 bits) => **Recommended IDE**
 
-* [C++ Basics](https://en.wikipedia.org/wiki/C%2B%2B) - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
+* [C++](https://en.wikipedia.org/wiki/C%2B%2B) Basics - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
   - Hello World to Programming
     - [Hello World - Writing, Compiling and Running a C++ Program](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Hello_World_-_Writing,_Compiling_and_Running_a_C++_Program)
     - [Your First C++ Program Explained](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Your_First_C++_Program_Explained)
