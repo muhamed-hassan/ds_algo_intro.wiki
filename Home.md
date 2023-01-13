@@ -5,6 +5,7 @@
 * [C++ Basics](https://en.wikipedia.org/wiki/C%2B%2B) - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
   - [Data types](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Variables_and_types)
   - [Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators)
+    - [Arithmetic Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators#Arithmetic_operators)
     - [Logical Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators/Logical_Operators)
     - [Conditional Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators/Conditional_Operators)
   - [Flow of control](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control)
