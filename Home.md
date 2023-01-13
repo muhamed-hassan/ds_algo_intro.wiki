@@ -2,7 +2,7 @@
 
 * [Way of thinking and problem solving](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠
 
-* [Code::Blocks](https://en.wikipedia.org/wiki/Code::Blocks) (`codeblocks-VERSIONmingw-setup.exe`: Download Type for Windows OS 64 bits) => Recommended IDE
+* [Code::Blocks](https://en.wikipedia.org/wiki/Code::Blocks) (`codeblocks-VERSIONmingw-setup.exe`: Download Type for Windows OS 64 bits) => **Recommended IDE**
 
 * [C++ Basics](https://en.wikipedia.org/wiki/C%2B%2B) - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
   - Hello World to Programming
