@@ -1,4 +1,6 @@
-# Resources:
+# [`Computer`](https://en.wikipedia.org/wiki/Motherboard)
+
+## Points to take-care-of during development:
 
 * [RAM](https://en.wikipedia.org/wiki/Random-access_memory) space
 
