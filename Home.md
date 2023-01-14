@@ -2,6 +2,9 @@
 
 * [Way of thinking and problem solving](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠
 
+* Discrete Mathematics
+  - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
+
 * [Code::Blocks](https://en.wikipedia.org/wiki/Code::Blocks) (`codeblocks-VERSIONmingw-setup.exe`: Download Type for Windows OS 64 bits) => **Recommended IDE**
 
 * [C++](https://en.wikipedia.org/wiki/C%2B%2B) Basics - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
