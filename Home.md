@@ -7,7 +7,7 @@
 
 * [Code::Blocks](https://en.wikipedia.org/wiki/Code::Blocks) (`codeblocks-VERSIONmingw-setup.exe`: [Download Type for Windows OS 64 bits](http://www.codeblocks.org/downloads/binaries/)) => **Recommended IDE**
 
-* [C++](https://en.wikipedia.org/wiki/C%2B%2B) Basics - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
+* [C++](https://en.wikipedia.org/wiki/C%2B%2B) **Basics** - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
   - Hello World to Programming
     - [Hello World - Writing, Compiling and Running a C++ Program](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Hello_World_-_Writing,_Compiling_and_Running_a_C++_Program)
     - [Your First C++ Program Explained](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Your_First_C++_Program_Explained)
@@ -28,7 +28,7 @@
   - [Functions](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Statements/Functions) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Functions)
   - [Structures](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Structures)
 
-* [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) Basics
+* [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) **Basics**
   - If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
   - **Algorithm complexity** is defined by how to measure the 
     - _efficiency_ which is defined as not consuming a lot of money (fucken electricity and bare metal hardware usage) 😁 by less usage of machine's resources as much as we can along the time and 
