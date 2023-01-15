@@ -5,7 +5,7 @@
 * Discrete Mathematics
   - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
 
-* [Code::Blocks](https://en.wikipedia.org/wiki/Code::Blocks) (`codeblocks-VERSIONmingw-setup.exe`: [Download Type for Windows OS 64 bits](http://www.codeblocks.org/downloads/binaries/)) => **Recommended IDE**
+* [Code::Blocks](https://en.wikipedia.org/wiki/Code::Blocks) (`codeblocks-`**VERSION**`mingw-setup.exe`: [Download Type for Windows OS 64 bits](http://www.codeblocks.org/downloads/binaries/)) => **Recommended IDE**
 
 * [C++](https://en.wikipedia.org/wiki/C%2B%2B) **Basics** - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
   - Hello World to Programming
