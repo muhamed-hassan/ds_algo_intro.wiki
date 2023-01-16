@@ -21,26 +21,7 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 ***
 
-* [C++](https://en.wikipedia.org/wiki/C%2B%2B) **Basics** - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
-  - Hello World to Programming
-    - [Hello World - Writing, Compiling and Running a C++ Program](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Hello_World_-_Writing,_Compiling_and_Running_a_C++_Program)
-    - [Your First C++ Program Explained](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Your_First_C++_Program_Explained)
-    - [Modifications to the Above Program](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Modifications_to_the_Above_Program)
-    - [Fundamentals for getting started](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Chapter_2:_Fundamentals_for_getting_started)
-    - [I/O Streams](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#I/O_Streams)
-  - [Data types](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Variables_and_types)
-  - [Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators)
-    - [Arithmetic Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators#Arithmetic_operators)
-    - [Logical Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators/Logical_Operators)
-    - [Conditional Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators/Conditional_Operators)
-  - [Flow of control](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control)
-    - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Conditionals)
-    - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Loops_(iterations)) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Iterations)
-  - [Standard Input/Output streams Library](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/IO) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Standard_IO)
-  - [Arrays](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Arrays) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Static_arrays)
-  - [Pointers](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Pointers)
-  - [Functions](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Statements/Functions) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Functions)
-  - [Structures](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Structures)
+
 
 * [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) **Basics**
   - ss
