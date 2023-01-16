@@ -2,7 +2,7 @@ Open lessons by order, then check the added links to start on.
 
 ***
 
-# Lessons:
+### Lessons:
 
 * Lesson 1
   - [Overview](https://en.wikipedia.org/wiki/C%2B%2B)
