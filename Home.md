@@ -25,7 +25,7 @@ Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_i
 
 ***
 
-* [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) in a nutshell 😉
+### [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) in a nutshell 😉
   - **Algorithm complexity** is defined by how to measure the 
     - _efficiency_ which is defined as not consuming a lot of money (fucken electricity and bare metal hardware usage) 😁 by less usage of machine's resources as much as we can along the time and 
     - _correctness_ which is defined by working as expected of a certain algorithm which is defined by a way of solving a certain problem (Just a bunch of well defined logical steps NOT INVENTING THE ATOM 🤔 as [mad-scientists](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) do. We reuse mate 😘)
