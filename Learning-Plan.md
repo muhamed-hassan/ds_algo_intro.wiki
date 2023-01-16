@@ -13,3 +13,5 @@ Happy learning 😉
   - [Algorithm Analysis](https://en.wikibooks.org/wiki/Algorithms/Mathematical_Background)
 
 * Lesson 3
+  - [Overview about Data Structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
+  - [List of Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures)
