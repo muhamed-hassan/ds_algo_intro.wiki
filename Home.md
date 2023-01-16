@@ -1,9 +1,23 @@
-# Enjoy those gummies 😍 🙌:
+# Prerequisites:
 
 * [Way of thinking and problem solving](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠
 
 * Discrete Mathematics
   - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
+
+* [C++](https://en.wikipedia.org/wiki/C%2B%2B) **Basics**
+
+***
+
+# References:
+
+* [C++ Basics](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
+
+* d
+
+If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
+
+***
 
 * [C++](https://en.wikipedia.org/wiki/C%2B%2B) **Basics** - [Reference](https://en.wikibooks.org/wiki/C%2B%2B_Programming) 
   - Hello World to Programming
@@ -27,7 +41,7 @@
   - [Structures](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Structures)
 
 * [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) **Basics**
-  - If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
+  - ss
   - **Algorithm complexity** is defined by how to measure the 
     - _efficiency_ which is defined as not consuming a lot of money (fucken electricity and bare metal hardware usage) 😁 by less usage of machine's resources as much as we can along the time and 
     - _correctness_ which is defined by working as expected of a certain algorithm which is defined by a way of solving a certain problem (Just a bunch of well defined logical steps NOT INVENTING THE ATOM 🤔 as [mad-scientists](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) do. We reuse mate 😘)
