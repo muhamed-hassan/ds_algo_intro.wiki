@@ -21,6 +21,10 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 ***
 
+Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code::Blocks-IDE) 😍
+
+***
+
 
 
 * [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) **Basics**
