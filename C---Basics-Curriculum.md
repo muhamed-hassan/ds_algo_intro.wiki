@@ -1,3 +1,7 @@
+Open lessons by order, then check the added links to start on.
+
+***
+
 # Lessons:
 
 * Lesson 1
