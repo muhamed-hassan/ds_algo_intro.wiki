@@ -11,7 +11,7 @@
 
 # References:
 
-* [C++ Basics](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
+* [C++](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
 
 * d
 
