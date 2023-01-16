@@ -15,3 +15,12 @@ Happy learning 😉
 * Lesson 3
   - [Overview about Data Structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
   - [List of Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures)
+
+* Lesson 4
+  - [Arrays](https://en.wikibooks.org/wiki/Data_Structures/Arrays)
+
+* Lesson 5
+  - [List Structures and Iterators](https://en.wikibooks.org/wiki/Data_Structures/List_Structures)
+
+* Lesson 6
+  - [Stacks and Queues](https://en.wikibooks.org/wiki/Data_Structures/Stacks_and_Queues)
