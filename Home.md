@@ -1,5 +1,7 @@
 # Prerequisites:
 
+* [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
+
 * [Way of thinking and problem solving](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠
 
 * Discrete Mathematics
