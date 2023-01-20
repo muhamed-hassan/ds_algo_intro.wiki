@@ -7,7 +7,7 @@
 * Discrete Mathematics
   - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
 
-* [C++ Basics](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C---Basics-Curriculum)
+* [C++ Basics](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
 
 ***
 
