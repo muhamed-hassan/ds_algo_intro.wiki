@@ -5,6 +5,7 @@
 * [Way of thinking and problem solving](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠
 
 * Discrete Mathematics
+  - [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
   - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
 
 * [C++ Basics](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
