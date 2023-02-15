@@ -1,4 +1,4 @@
-# Prerequisites:
+# Curriculum:
 
 * [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
 
