@@ -1,3 +1,7 @@
+![14-3-1024x768](https://user-images.githubusercontent.com/17825804/219609836-37868955-45fc-4e0c-bd83-b81fcf98b7eb.png)
+
+***
+
 # Curriculum:
 
 * [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
