@@ -1,3 +1,5 @@
+![Icon PC](https://user-images.githubusercontent.com/17825804/221252161-a9de92f2-6177-42ce-83a8-7e1888c1dfee.png)
+
 # [`Computer`](https://en.wikipedia.org/wiki/Motherboard)
 
 ## Points to take-care-of during development:
