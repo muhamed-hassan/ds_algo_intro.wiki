@@ -12,6 +12,8 @@
   - [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
   - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
 
+* [Computer Program](https://en.wikipedia.org/wiki/Computer_program)
+
 * [C++ Basics](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
 
 ***
