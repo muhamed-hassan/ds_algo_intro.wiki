@@ -4,10 +4,6 @@
 
 # Curriculum:
 
-* [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
-
-* [Way of thinking and problem solving](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠
-
 * Discrete Mathematics
   - [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
   - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
