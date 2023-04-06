@@ -12,6 +12,8 @@
 
 * [C++ Basics](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
 
+* [Overview on Data Structures and Algorithms](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Learning-Plan)
+
 ***
 
 # References:
