@@ -2,7 +2,7 @@
 
 ***
 
-# Curriculum:
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * Discrete Mathematics
   - [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
