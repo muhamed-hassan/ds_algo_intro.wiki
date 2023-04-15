@@ -2,7 +2,7 @@
 
 # [`Computer`](https://en.wikipedia.org/wiki/Motherboard)
 
-## Points to take-care-of during development:
+## Points to take-care-of during development AKA `what your code shall be done as a part of a software under development ?`:
 
 * [RAM](https://en.wikipedia.org/wiki/Random-access_memory) space
 
