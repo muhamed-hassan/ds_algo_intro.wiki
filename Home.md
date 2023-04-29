@@ -18,7 +18,9 @@
 
 # References:
 
-* [C++](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
+* [C++ Programming - wikibook](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
+
+* [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
 
 * [Algorithms](https://en.wikibooks.org/wiki/Algorithms)
 
