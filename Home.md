@@ -26,6 +26,7 @@
 
 * [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
   - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
+  - [Example in action](https://github.com/muhamed-hassan/ds_algo_intro/wiki/how-to-run-the-app-using-main-(-))
 
 ***
 
