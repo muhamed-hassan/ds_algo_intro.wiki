@@ -18,7 +18,9 @@ Happy learning 😉
     - [I/O Streams](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#I/O_Streams)
 
 * Lesson 3
-  - [Data types](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Variables_and_types)
+  - [Variables](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables)
+  - [Data types](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type) 
+  - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Variables_and_types)
   
 * Lesson 4
   - [Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators)
@@ -29,19 +31,23 @@ Happy learning 😉
 * Lesson 5 
   - [Flow of control](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control)
     - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Conditionals)
-    - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Loops_(iterations)) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Iterations)
+    - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Loops_(iterations)) 
+  - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Iterations)
   
 * Lesson 6
-  - [Standard Input/Output streams Library](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/IO) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Standard_IO)
+  - [Standard Input/Output streams Library](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/IO) 
+  - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Standard_IO)
   
 * Lesson 7
-  - [Arrays](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Arrays) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Static_arrays)
+  - [Arrays](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Arrays) 
+  - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Static_arrays)
   
 * Lesson 8
   - [Pointers](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Pointers)
 
 * Lesson 9
-  - [Functions](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Statements/Functions) - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Functions)
+  - [Functions](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Statements/Functions) 
+  - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Functions)
 
 * Lesson 10
   - [Structures](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Structures)
