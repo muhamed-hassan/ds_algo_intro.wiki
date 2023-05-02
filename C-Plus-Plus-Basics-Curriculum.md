@@ -19,7 +19,8 @@ Happy learning 😉
 
 * Lesson 3
   - [Variables](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables)
-  - [Data types](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type) 
+  - [Data types](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type)
+  - [Type casting](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type_Casting) 
   - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Variables_and_types)
   
 * Lesson 4
