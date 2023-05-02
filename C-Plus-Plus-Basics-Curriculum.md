@@ -60,3 +60,6 @@ Happy learning 😉
   - [Compiler](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler)
     - [Preprocessor](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler/Preprocessor)
     - [Linker](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler/Linker)
+
+* Lesson 12
+  - [Enumeration](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Enumeration)
