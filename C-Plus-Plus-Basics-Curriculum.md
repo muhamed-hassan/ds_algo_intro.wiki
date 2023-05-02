@@ -52,3 +52,9 @@ Happy learning 😉
 
 * Lesson 10
   - [Structures](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Structures)
+
+* Lesson 11
+  - [File organization](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/File_Organization)
+  - [Compiler](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler)
+    - [Preprocessor](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler/Preprocessor)
+    - [Linker](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler/Linker)
