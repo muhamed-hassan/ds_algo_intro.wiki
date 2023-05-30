@@ -4,6 +4,10 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
+* [Logical Reasoning](https://en.wikipedia.org/wiki/Logical_reasoning)
+
+* [Inductive Reasoning](https://en.wikipedia.org/wiki/Inductive_reasoning)
+
 * Discrete Mathematics
   - [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
   - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
