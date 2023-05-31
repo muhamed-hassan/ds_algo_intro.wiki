@@ -4,8 +4,6 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* [Logical Reasoning](https://en.wikipedia.org/wiki/Logical_reasoning)
-
 * [Inductive Reasoning](https://en.wikipedia.org/wiki/Inductive_reasoning)
 
 * Discrete Mathematics
