@@ -11,3 +11,11 @@
 * [Disk](https://en.wikipedia.org/wiki/Hard_disk_drive) space
 
 * [Network](https://en.wikipedia.org/wiki/Computer_network) usage (IO calls over network as their number and size)
+
+***
+
+[Computer](https://en.wikipedia.org/wiki/Computer) is considered the evolvement of manufactured different hardware which is a science taught inside [electronics](https://en.wikipedia.org/wiki/Electronics) section. Because hardware components are not limited to computer device only. It has other applications in real life as mentioned before.
+
+**`FYI:`** the real place in the future of electronics section should be as below:
+
+Faculty of [Engineering](https://en.wikipedia.org/wiki/Engineering) > [Major](https://en.wikipedia.org/wiki/Academic_major) of [Electricity](https://en.wikipedia.org/wiki/Electricity) > [Minor](https://en.wikipedia.org/wiki/Academic_minor) of [Electronics](https://en.wikipedia.org/wiki/Electronics)
