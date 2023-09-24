@@ -46,3 +46,15 @@ Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_i
   - **Algorithm complexity** is defined by how to measure the 
     - _efficiency_ which is defined as not consuming a lot of money 💰 AKA `fucken `[`electricity ⚡ consumption`](https://en.wikipedia.org/wiki/Electricity_pricing) and [`bare metal hardware`](https://en.wikipedia.org/wiki/Bare_machine)` usage` 😁 by less usage of [machine's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) as much as we can along the time and 
     - _correctness_ which is defined by working as expected of a certain algorithm which is defined by a way of solving a certain problem AKA Just a bunch of well defined logical steps NOT [INVENTING THE ATOM](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) 🤔 as [mad-scientists](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) do. We reuse mate 😘.
+
+***
+
+**`Life wisdom:`** 
+
+* Always teach yourself to re-use the abstraction AKA the easy interfaces of other complicated code to facilitate the development a bit.
+
+* Do not invent the fucken wheel.
+
+* Upon need check the existence of an abstraction that do a certain thing according to the task on hand in the language features or an existing library in the project you're working on as the development framework or others. Otherwise do a **tradeoff**: should i raise a request to the highest technical head in the room to bring an external library to the app OR can i code it myself with a good understanding on the theory behind the code AKA the mathematical topics behind it.
+
+* Think about abstraction from external libraries as a black box who has a expected certain input and expected certain output to do the job.
