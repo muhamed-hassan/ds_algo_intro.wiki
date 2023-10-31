@@ -44,7 +44,9 @@ Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_i
 
 ### [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) in a nutshell 😉
   - **Algorithm complexity** is defined by how to measure the 
-    - _efficiency_ which is defined as not consuming a lot of money 💰 AKA `fucken `[`electricity ⚡ consumption`](https://en.wikipedia.org/wiki/Electricity_pricing) and [`bare metal hardware`](https://en.wikipedia.org/wiki/Bare_machine)` usage` 😁 by less usage of [machine's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) as much as we can along the time and 
+    - _efficiency_ which is defined as not consuming a lot of money 💰 AKA `fucken `[`electricity ⚡ consumption`](https://en.wikipedia.org/wiki/Electricity_pricing) and [`bare metal hardware`](https://en.wikipedia.org/wiki/Bare_machine)` usage` 😁 by less usage of [machine's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) as much as we can along the time and
+      - always teach yourself how to write efficient code by cutting down unnecessary written code as simplifying mathematical steps
+      - try along the time when coding a certain thing to write a code that does not consume a lot of those **4 machine's resources** which translates in action to electricity consumption
     - _correctness_ which is defined by working as expected of a certain algorithm which is defined by a way of solving a certain problem AKA Just a bunch of well defined logical steps NOT [INVENTING THE ATOM](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) 🤔 as [mad-scientists](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/) do. We reuse mate 😘.
 
 ***
