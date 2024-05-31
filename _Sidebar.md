@@ -3,3 +3,4 @@
 3. [Common Data Structure Operations](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Common-Data-Structure-Operations)
 4. [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code::Blocks-IDE)
 5. [Program Analysis](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Program-analysis)
+6. [Life needs to work as a software developer](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Life-needs-to-work-as-a-software-developer)
