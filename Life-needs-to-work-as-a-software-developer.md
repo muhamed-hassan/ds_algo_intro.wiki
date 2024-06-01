@@ -17,3 +17,9 @@ The below are needed regardless of your development specialization on the level 
 * update an existing element
 * remove an existing element
 * get an existing element
+
+***
+***
+
+![giphy](https://github.com/muhamed-hassan/ds_algo_intro/assets/17825804/8f627930-f003-4f55-b11c-f8d58e4a9f31)
+
