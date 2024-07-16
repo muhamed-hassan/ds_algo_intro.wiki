@@ -64,3 +64,7 @@ Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_i
 ### [Life example](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
 I had to make a generic http-client that works with common http-verbs to fit certain use cases where you can plug-in that easy interface of http-client within android-application to communicate with the backend effectively or within a scheduled-job component in the backend. This result in centralized control and less code in the future for re-use as an abstracted http-client within a certain project.
+
+***
+
+![1520125122951](https://user-images.githubusercontent.com/17825804/219609750-7e9dbcc1-1f2c-4dd2-b381-47e1bae59372.png)
