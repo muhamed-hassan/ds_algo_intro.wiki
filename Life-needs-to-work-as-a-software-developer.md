@@ -1,3 +1,5 @@
+![d7521wa-d325bd55-f30d-4f58-95c8-a951f6098098](https://github.com/user-attachments/assets/2d3efbdc-4ee6-4092-a089-f1ec045058a9)
+
 The below are needed regardless of your development specialization on the level of professions in [**`software development companies`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend).
 
 # Available development specializations:
