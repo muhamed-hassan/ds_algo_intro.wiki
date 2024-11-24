@@ -51,6 +51,8 @@ Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_i
 
 ***
 
+![giphy-2](https://github.com/user-attachments/assets/5bdf0627-3e47-45d2-9b26-4f2a388989da)
+
 ### `Life wisdom:`
 
 * Always teach yourself to re-use the abstraction AKA the easy interfaces of other complicated code to facilitate the development a bit.
