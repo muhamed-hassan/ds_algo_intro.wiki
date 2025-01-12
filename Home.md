@@ -6,7 +6,7 @@
 
 * [Inductive Reasoning](https://en.wikipedia.org/wiki/Inductive_reasoning)
 
-* Discrete Mathematics
+* [Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
   - [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
   - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
 
@@ -22,6 +22,10 @@
 
 * [C++ Programming - wikibook](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
 
+* [A Complete Guide to Programming in C++](https://github.com/user-attachments/files/18298605/A.Complete.Guide.to.Programming.in.C%2B%2B.pdf)
+
+* [Beginning C++ Programming](https://github.com/user-attachments/files/18298615/Beginning.C%2B%2B.Programming.pdf)
+
 * [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
 
 * [Algorithms](https://en.wikibooks.org/wiki/Algorithms)
@@ -31,6 +35,8 @@
 * [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
   - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
   - [Example in action](https://github.com/muhamed-hassan/ds_algo_intro/wiki/how-to-run-the-app-using-main-(-))
+
+* [Discrete mathematics](https://en.wikibooks.org/wiki/Discrete_Mathematics)
 
 ***
 
