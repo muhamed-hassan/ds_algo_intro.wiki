@@ -20,9 +20,9 @@ A basic way of thinking to write simple small programs, then this way will grow 
 * [2] Processing the received inputs:
   - define a PI constant to be used later in the calculations using a definition of a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
     - PI constant is 3.14159
-  - compute the value of `area` based on that PI constant beside using the values of the received inputs, then store the value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
+  - compute the value of `area` based on that PI constant beside using the values of the received inputs, then store the computed value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
     - mathematical formula of computing the `area` is `area = bi * radius * radius`
-  - compute the value of `circumference` based on that PI constant beside using the values of the received inputs, then store the value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
+  - compute the value of `circumference` based on that PI constant beside using the values of the received inputs, then store the computed value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
     - mathematical formula of computing the `circumference` is `circumference = 2 * bi * radius`
 
 * [3] Displaying the results after processing them properly to the user using some sort of `output-mechanism` that are attached to the computer
@@ -61,7 +61,7 @@ void displayProgramOneAnalysis() {
     - miles are 96
 
 * [2] Processing the received inputs:
-  - convert the miles into kilometers by applying this mathematical formula `kilometers = 1.6 * miles`, then store the value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
+  - convert the miles into kilometers by applying this mathematical formula `kilometers = 1.6 * miles`, then store the computed value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
 
 * [3] Displaying the results after processing them properly to the user using some sort of `output-mechanism` that are attached to the computer
   - display "recievedValueOfMiles miles is computedValueOfKilometers kilometers"
