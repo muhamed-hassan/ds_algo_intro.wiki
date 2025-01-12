@@ -13,16 +13,21 @@ A basic way of thinking to write simple small programs, then this way will grow 
 
 ### Applied logical steps on example 1:
 
-* [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios.
+* [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
+  - receive the value of `radius` as a positive [**decimal fraction number**](https://en.wikipedia.org/wiki/Decimal#Decimal_fractions)
+    - radius is 5.5
 
 * [2] Processing the received inputs:
-  - define a PI constant to be used later in our calculations 
-  - compute the value of `area` based on that PI constant beside using the value of the received inputs
-  - compute the value of `circumference` based on that PI constant beside using the value of the received inputs
+  - define a PI constant to be used later in the calculations using a definition of a **decimal fraction number**
+    - PI constant is 3.14159
+  - compute the value of `area` based on that PI constant beside using the value of the received inputs that will be stored later in a variable that is defined as a **decimal fraction number**
+    - mathematical formula of computing the `area` is `area = bi * radius * radius`
+  - compute the value of `circumference` based on that PI constant beside using the value of the received inputs that will be stored later in a variable that is defined as a **decimal fraction number**
+    - mathematical formula of computing the `circumference` is `circumference = 2 * bi * radius`
 
 * [3] Displaying the results after processing them properly to the user using some sort of `output-mechanism` that are attached to the computer
-  - displaying the calculated value of `area`
-  - displaying the calculated value of `circumference`
+  - displaying the calculated value of `area` as "area = computedValueOfArea"
+  - displaying the calculated value of `circumference` as "circumference = computedValueOfCircumference"
 
 ```
 void displayProgramOneAnalysis() {
@@ -44,5 +49,39 @@ void displayProgramOneAnalysis() {
     // Outputs
     cout << "area = " << area << endl;
     cout << "circumference = " << circumference << endl;
+}
+```
+
+***
+
+### Applied logical steps on example 2:
+
+* [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
+  - receive the value of `miles` as a positive [**integer number**](https://en.wikipedia.org/wiki/Integer)
+    - miles are 96
+
+* [2] Processing the received inputs:
+  - converting the miles into kilometers by applying this mathematical formula `kilometers = 1.6 * miles`
+
+* [3] Displaying the results after processing them properly to the user using some sort of `output-mechanism` that are attached to the computer
+  - displaying "recievedValueOfMiles miles is computedValueOfKilometers kilometers"
+
+```
+void displayProgramTwoAnalysis() {
+    /*
+    Problem definition:
+    *******************
+    Write a program that reads a mile from the console, and converts it
+    to kilometers, and displays the result
+    */
+
+    // Inputs => assume it has been entered via the user
+    int miles = 96;
+
+    // Processing
+    float kilometers = 1.6 * miles;
+
+    // Outputs
+    cout << miles << " miles is " << kilometers << " kilometers" << endl;
 }
 ```
