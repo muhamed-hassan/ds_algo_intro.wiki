@@ -26,8 +26,8 @@ A basic way of thinking to write simple small programs, then this way will grow 
     - mathematical formula of computing the `circumference` is `circumference = 2 * bi * radius`
 
 * [3] Displaying the results after processing them properly to the user using some sort of `output-mechanism` that are attached to the computer
-  - displaying the calculated value of `area` as "area = computedValueOfArea"
-  - displaying the calculated value of `circumference` as "circumference = computedValueOfCircumference"
+  - display the calculated value of `area` as "area = computedValueOfArea"
+  - display the calculated value of `circumference` as "circumference = computedValueOfCircumference"
 
 ```
 void displayProgramOneAnalysis() {
@@ -61,10 +61,10 @@ void displayProgramOneAnalysis() {
     - miles are 96
 
 * [2] Processing the received inputs:
-  - converting the miles into kilometers by applying this mathematical formula `kilometers = 1.6 * miles`
+  - convert the miles into kilometers by applying this mathematical formula `kilometers = 1.6 * miles`
 
 * [3] Displaying the results after processing them properly to the user using some sort of `output-mechanism` that are attached to the computer
-  - displaying "recievedValueOfMiles miles is computedValueOfKilometers kilometers"
+  - display "recievedValueOfMiles miles is computedValueOfKilometers kilometers"
 
 ```
 void displayProgramTwoAnalysis() {
