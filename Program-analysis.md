@@ -25,7 +25,7 @@ A basic way of thinking to write simple small programs, then this way will grow 
   - compute the value of `circumference` based on that PI constant beside using the values of the received inputs, then store the computed value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
     - mathematical formula of computing the `circumference` is `circumference = 2 * bi * radius`
 
-* [3] Displaying the results after processing them properly to the user using some sort of `output-mechanism` that are attached to the computer
+* [3] Displaying the results after processing them properly to the user using `some sort of output-mechanism` that are attached to the computer
   - display the calculated value of `area` as "area = computedValueOfArea"
   - display the calculated value of `circumference` as "circumference = computedValueOfCircumference"
 
@@ -63,7 +63,7 @@ void displayProgramOneAnalysis() {
 * [2] Processing the received inputs:
   - convert the miles into kilometers by applying this mathematical formula `kilometers = 1.6 * miles`, then store the computed value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
 
-* [3] Displaying the results after processing them properly to the user using some sort of `output-mechanism` that are attached to the computer
+* [3] Displaying the results after processing them properly to the user using `some sort of output-mechanism` that are attached to the computer
   - display "recievedValueOfMiles miles is computedValueOfKilometers kilometers"
 
 ```
