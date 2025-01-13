@@ -127,3 +127,6 @@ void displayProgramThreeAnalysis() {
 ***
 
 The rest is left as a homework for practice purposes. Just follow the used pattern in the previous examples of analyzing the requirements of the application in order to write its corresponding program. No need to rush. 😇 💪 
+
+![diaigv8-02395ef6-7529-4afa-9266-e9502c6f8699](https://github.com/user-attachments/assets/be38bf33-7581-4b1d-b996-71019d88cddd)
+
