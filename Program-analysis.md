@@ -123,3 +123,7 @@ void displayProgramThreeAnalysis() {
     cout << "The interest is " << interest << endl;
 }
 ```
+
+***
+
+The rest is left as a homework for practice purposes. Just follow the used pattern in the previous examples of analyzing the requirements of the application in order to write its corresponding program. No need to rush. 😇 💪 
