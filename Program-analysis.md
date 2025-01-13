@@ -85,3 +85,41 @@ void displayProgramTwoAnalysis() {
     cout << miles << " miles is " << kilometers << " kilometers" << endl;
 }
 ```
+
+***
+
+### Applied logical steps on example 3:
+
+* [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
+  - receive the value of `balance` as a positive [**integer number**](https://en.wikipedia.org/wiki/Integer) that will be stored later in a variable that is defined as an [**integer number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
+    - balance is 1000
+  - receive the value of `annualInterestRate` as a positive [**decimal fraction number**](https://en.wikipedia.org/wiki/Decimal#Decimal_fractions) that will be stored later in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
+    - annualInterestRate is 3.5
+
+* [2] Processing the received inputs:
+  - compute the value of `interest` based on the values of the received inputs, then store the computed value in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
+    - mathematical formula of computing the `interest` is `interest = balance * (annualInterestRate / 1200)`
+
+* [3] Displaying the results after processing them properly to the user using `some sort of output-mechanism` that are attached to the computer
+  - display "The interest is computedValueOfInterest"
+
+```
+void displayProgramThreeAnalysis() {
+    /*
+    Problem definition:
+    *******************
+    Write a program that reads the balance and the annual percentage interest rate
+    and displays the interest for the next month.
+    */
+
+    // Inputs => assume they have been entered via the user
+    int balance = 1000;
+    float annualInterestRate = 3.5;
+
+    // Processing
+    float interest = balance * (annualInterestRate / 1200);
+
+    // Outputs
+    cout << "The interest is " << interest << endl;
+}
+```
