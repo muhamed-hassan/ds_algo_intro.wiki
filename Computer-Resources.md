@@ -19,3 +19,9 @@
 **`FYI:`** the real place in the future of electronics section should be as below:
 
 Faculty of [Engineering](https://en.wikipedia.org/wiki/Engineering) > [Major](https://en.wikipedia.org/wiki/Academic_major) of [Electricity](https://en.wikipedia.org/wiki/Electricity) > [Minor](https://en.wikipedia.org/wiki/Academic_minor) of [Electronics](https://en.wikipedia.org/wiki/Electronics)
+
+***
+***
+
+![1340753](https://github.com/user-attachments/assets/f020e6ec-ca44-44c1-9680-e51dc2055de9)
+
