@@ -45,3 +45,14 @@ The average of four numbers is : 21.25
 
 ***
 
+Write a Program to Find the Maximum and Minimum in this Array {10, 12, 45, 48, 22, 18}.
+
+**Sample Output:**
+
+```
+Maximum = 48
+
+Minimum = 10
+```
+
+***
