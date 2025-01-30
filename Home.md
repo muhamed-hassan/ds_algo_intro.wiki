@@ -51,10 +51,6 @@ What is a [lab notebook](https://en.wikipedia.org/wiki/Lab_notebook)?
 
 ***
 
-Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code::Blocks-IDE) 😍
-
-***
-
 ### [Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures) and [Algorithms](https://en.wikipedia.org/wiki/Algorithm) in a nutshell 😉
   - **Algorithm complexity** is defined by how to measure the 
     - _efficiency_ which is defined as not consuming a lot of money 💰 AKA `fucken `[`electricity ⚡ consumption`](https://en.wikipedia.org/wiki/Electricity_pricing) and [`bare metal hardware`](https://en.wikipedia.org/wiki/Bare_machine)` usage` 😁 by less usage of [machine's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) as much as we can along the time and
