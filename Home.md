@@ -13,8 +13,10 @@
 * [Computer Program](https://en.wikipedia.org/wiki/Computer_program)
 
 * [C++ Programming Constructs](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
+  - Lab exercises
 
 * [Overview on Data Structures and Algorithms](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Learning-Plan)
+  - Lab exercises
 
 ***
 
