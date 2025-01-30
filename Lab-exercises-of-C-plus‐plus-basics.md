@@ -1,1 +1,42 @@
-TODO
+Write a program in C++ to print the sum of two numbers.
+
+**Sample Output:** `The sum of 29 and 30 is : 59`
+
+***
+
+Write a C++ program to find the Area and Perimeter of a Rectangle where its length is 10 and its width 15.
+
+**Sample Output:**
+
+```
+The area of the rectangle is : 150
+
+The perimeter of the rectangle is : 50
+```
+
+***
+
+Write a C++ program to convert temperature in Celsius to Fahrenheit where the temperature in Celsius is 35.
+
+**Sample Output:**
+
+```
+The temperature in Celsius : 35
+
+The temperature in Fahrenheit : 95
+```
+
+***
+
+Write a C++ program to compute the total and average of those numbers {25, 20, 15, 25}.
+
+**Sample Output:**
+
+```
+The total of four numbers is : 85
+
+The average of four numbers is : 21.25
+```
+
+***
+
