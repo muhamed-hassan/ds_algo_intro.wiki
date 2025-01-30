@@ -46,6 +46,12 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 
 ***
 
+What is a [lab](https://en.wikipedia.org/wiki/Laboratory)?
+
+What is a [lab notebook](https://en.wikipedia.org/wiki/Lab_notebook)?
+
+***
+
 Happy coding with [Code::Blocks IDE](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code::Blocks-IDE) 😍
 
 ***
