@@ -1,3 +1,8 @@
+![6874](https://github.com/user-attachments/assets/1435b03c-a7ee-441d-bd8f-597b6fd02302)
+
+***
+***
+
 Write a program in C++ to print the sum of two numbers.
 
 **Sample Output:** `The sum of 29 and 30 is : 59`
