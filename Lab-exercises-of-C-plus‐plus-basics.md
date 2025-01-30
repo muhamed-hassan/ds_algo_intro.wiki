@@ -54,5 +54,3 @@ Maximum = 48
 
 Minimum = 10
 ```
-
-***
