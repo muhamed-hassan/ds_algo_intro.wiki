@@ -29,3 +29,7 @@ Happy learning 😉
 
 * Lesson 6
   - [Stacks and Queues](https://en.wikibooks.org/wiki/Data_Structures/Stacks_and_Queues)
+
+* Lesson 7
+  - [Searching](https://en.wikipedia.org/wiki/Search_algorithm)
+    - [Linear search](https://en.wikipedia.org/wiki/Linear_search)
