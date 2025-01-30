@@ -33,3 +33,6 @@ Happy learning 😉
 * Lesson 7
   - [Searching](https://en.wikipedia.org/wiki/Search_algorithm)
     - [Linear search](https://en.wikipedia.org/wiki/Linear_search)
+
+* Lesson 8
+  - [Sorting](https://en.wikipedia.org/wiki/Sorting_algorithm)
