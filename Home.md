@@ -53,20 +53,6 @@ What is a [lab notebook](https://en.wikipedia.org/wiki/Lab_notebook)?
 
 ![giphy-2](https://github.com/user-attachments/assets/5bdf0627-3e47-45d2-9b26-4f2a388989da)
 
-### `Life wisdom:`
-
-* Always teach yourself to re-use the abstraction AKA the easy interfaces of other complicated code to facilitate the development a bit.
-
-* Do not invent the fucken wheel.
-
-* Upon need check the existence of an abstraction that do a certain thing according to the task on hand in the language features or an existing library in the project you're working on as the development framework or others. Otherwise do a **tradeoff**: should i raise a request to the highest technical head in the room to bring an external library to the app OR can i code it myself with a good understanding on the theory behind the code AKA the mathematical topics behind it.
-
-* Think about abstraction from external libraries as a black box who has a expected certain input and expected certain output to do the job.
-
-### [Life example](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
-
-I had to make a generic http-client that works with common http-verbs to fit certain use cases where you can plug-in that easy interface of http-client within android-application to communicate with the backend effectively or within a scheduled-job component in the backend. This result in centralized control and less code in the future for re-use as an abstracted http-client within a certain project.
-
 ***
 
 ![1520125122951](https://user-images.githubusercontent.com/17825804/219609750-7e9dbcc1-1f2c-4dd2-b381-47e1bae59372.png)
