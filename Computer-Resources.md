@@ -12,11 +12,11 @@
 
 ## Points to take-care-of during development AKA `what your code shall be done as a part of a software under development ?`:
 
-* [RAM](https://en.wikipedia.org/wiki/Random-access_memory) **storage space**
+* [RAM](https://en.wikipedia.org/wiki/Random-access_memory) [**storage space**](https://en.wikipedia.org/wiki/Space_complexity)
 
-* [CPU](https://en.wikipedia.org/wiki/Central_processing_unit) **cpu time**
+* [CPU](https://en.wikipedia.org/wiki/Central_processing_unit) [**cpu time**](https://en.wikipedia.org/wiki/Time_complexity)
 
-* [Disk](https://en.wikipedia.org/wiki/Hard_disk_drive) **storage space**
+* [Disk](https://en.wikipedia.org/wiki/Hard_disk_drive) [**storage space**](https://en.wikipedia.org/wiki/Space_complexity)
 
 * [Network](https://en.wikipedia.org/wiki/Computer_network) usage **(IO calls over network as their number and size)**
 
