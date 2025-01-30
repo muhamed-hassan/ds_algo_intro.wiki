@@ -19,7 +19,7 @@ Happy learning 😉
 
 * Lesson 3
   - [Overview about Data Structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
-  - [List of Data Structures](https://en.wikipedia.org/wiki/List_of_data_structures)
+  - [Common Data Structures Operations](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Common-Data-Structure-Operations)
 
 * Lesson 4
   - [Arrays](https://en.wikibooks.org/wiki/Data_Structures/Arrays)
