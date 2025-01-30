@@ -11,6 +11,10 @@ Write a program in C++ to print the sum of two numbers.
 
 Write a C++ program to find the Area and Perimeter of a Rectangle where its length is 10 and its width 15.
 
+area of rectangle = length × width
+
+Perimeter of a rectangle = 2 (Length + Width)
+
 **Sample Output:**
 
 ```
@@ -23,6 +27,8 @@ The perimeter of the rectangle is : 50
 
 Write a C++ program to convert temperature in Celsius to Fahrenheit where the temperature in Celsius is 35.
 
+Fahrenheit = ( 9 / 5 ) Celsius + 32
+
 **Sample Output:**
 
 ```
@@ -33,7 +39,7 @@ The temperature in Fahrenheit : 95
 
 ***
 
-Write a C++ program to compute the total and average of those numbers {25, 20, 15, 25}.
+Write a C++ program to compute the total and [average](https://en.wikipedia.org/wiki/Arithmetic_mean#Definition) of those numbers {25, 20, 15, 25}.
 
 **Sample Output:**
 
