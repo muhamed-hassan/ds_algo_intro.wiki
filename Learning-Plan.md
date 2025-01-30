@@ -16,6 +16,7 @@ Happy learning 😉
 * Lesson 2
   - [Algorithm Analysis](https://en.wikibooks.org/wiki/Algorithms/Mathematical_Background)
   - [Asymptotic Notation](https://en.wikibooks.org/wiki/Data_Structures/Asymptotic_Notation)
+  - [Big O Complexity Chart](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Big-O-Complexity-Chart)
 
 * Lesson 3
   - [Overview about Data Structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
