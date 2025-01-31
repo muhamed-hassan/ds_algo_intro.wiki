@@ -23,10 +23,14 @@ Happy learning 😉
   - [Common Data Structures Operations](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Common-Data-Structure-Operations)
 
 * Lesson 4
-  - [What is the ADT?](https://en.wikipedia.org/wiki/Abstract_data_type)
-    - [Arrays](https://en.wikibooks.org/wiki/Data_Structures/Arrays)
-    - [List Structures and Iterators](https://en.wikibooks.org/wiki/Data_Structures/List_Structures)
-    - [Stacks and Queues](https://en.wikibooks.org/wiki/Data_Structures/Stacks_and_Queues)
+  - [Data types](https://en.wikipedia.org/wiki/List_of_data_structures#Data_types)
+    - [Primitive types](https://en.wikipedia.org/wiki/Primitive_type)
+    - [Composite types](https://en.wikipedia.org/wiki/Composite_type)
+      - [Data type of array](https://en.wikipedia.org/wiki/Array_(data_type))
+    - [Abstract data types](https://en.wikipedia.org/wiki/Abstract_data_type)
+      - [List](https://en.wikipedia.org/wiki/List_(abstract_data_type))
+      - [Stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))
+      - [Queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type))
 
 * Lesson 5
   - [Searching](https://en.wikipedia.org/wiki/Search_algorithm)
