@@ -23,17 +23,14 @@ Happy learning 😉
   - [Common Data Structures Operations](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Common-Data-Structure-Operations)
 
 * Lesson 4
-  - [Arrays](https://en.wikibooks.org/wiki/Data_Structures/Arrays)
+  - [What is the ADT?](https://en.wikipedia.org/wiki/Abstract_data_type)
+    - [Arrays](https://en.wikibooks.org/wiki/Data_Structures/Arrays)
+    - [List Structures and Iterators](https://en.wikibooks.org/wiki/Data_Structures/List_Structures)
+    - [Stacks and Queues](https://en.wikibooks.org/wiki/Data_Structures/Stacks_and_Queues)
 
 * Lesson 5
-  - [List Structures and Iterators](https://en.wikibooks.org/wiki/Data_Structures/List_Structures)
-
-* Lesson 6
-  - [Stacks and Queues](https://en.wikibooks.org/wiki/Data_Structures/Stacks_and_Queues)
-
-* Lesson 7
   - [Searching](https://en.wikipedia.org/wiki/Search_algorithm)
     - [Linear search](https://en.wikipedia.org/wiki/Linear_search)
 
-* Lesson 8
+* Lesson 6
   - [Sorting](https://en.wikipedia.org/wiki/Sorting_algorithm)
