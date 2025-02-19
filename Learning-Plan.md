@@ -25,8 +25,9 @@ Happy learning 😉
 * Lesson 4
   - [Data types](https://en.wikipedia.org/wiki/List_of_data_structures#Data_types)
     - [Primitive types](https://en.wikipedia.org/wiki/Primitive_type)
+      - [Enumerated data type](https://en.wikipedia.org/wiki/Enumerated_type)
     - [Composite types](https://en.wikipedia.org/wiki/Composite_type)
-      - [Data type of array](https://en.wikipedia.org/wiki/Array_(data_type))
+      - [Array data type](https://en.wikipedia.org/wiki/Array_(data_type))
     - [Abstract data types](https://en.wikipedia.org/wiki/Abstract_data_type)
       - [List](https://en.wikipedia.org/wiki/List_(abstract_data_type))
       - [Stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))
