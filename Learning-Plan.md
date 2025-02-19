@@ -27,6 +27,7 @@ Happy learning 😉
     - [Primitive types](https://en.wikipedia.org/wiki/Primitive_type)
       - [Enumerated data type](https://en.wikipedia.org/wiki/Enumerated_type)
     - [Composite types](https://en.wikipedia.org/wiki/Composite_type)
+      - [Record data type](https://en.wikipedia.org/wiki/Record_(computer_science))
       - [Array data type](https://en.wikipedia.org/wiki/Array_(data_type))
     - [Abstract data types](https://en.wikipedia.org/wiki/Abstract_data_type)
       - [List](https://en.wikipedia.org/wiki/List_(abstract_data_type))
