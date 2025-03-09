@@ -65,3 +65,6 @@ Happy learning 😉
 
 * Lesson 12
   - [Enumeration](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Enumeration)
+
+* Lesson 13
+  - [Comments](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Comments)
