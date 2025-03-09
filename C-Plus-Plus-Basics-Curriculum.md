@@ -68,3 +68,9 @@ Happy learning 😉
 
 * Lesson 13
   - [Comments](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Comments)
+
+* Lesson 14
+  - Memory management
+    - What is RAM?
+    - What is the stack?
+    - What is the heap?
