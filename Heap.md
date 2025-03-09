@@ -1,0 +1,1 @@
+It's used to allocate memory at runtime of a size determined at runtime. 
