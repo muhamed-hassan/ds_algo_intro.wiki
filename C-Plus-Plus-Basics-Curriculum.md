@@ -71,6 +71,6 @@ Happy learning 😉
 
 * Lesson 14
   - Memory management
-    - What is RAM?
+    - What is [RAM](https://en.wikipedia.org/wiki/Random-access_memory)?
     - What is the stack?
     - What is the heap?
