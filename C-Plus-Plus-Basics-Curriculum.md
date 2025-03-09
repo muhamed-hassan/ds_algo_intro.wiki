@@ -72,5 +72,5 @@ Happy learning 😉
 * Lesson 14
   - Memory management
     - What is [RAM](https://en.wikipedia.org/wiki/Random-access_memory)?
-    - What is the stack?
-    - What is the heap?
+    - What is the [stack](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Stack)?
+    - What is the [heap](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Heap)?
