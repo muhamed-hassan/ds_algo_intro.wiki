@@ -5,11 +5,11 @@ Also it's used to allocate [composite data types](https://en.wikipedia.org/wiki/
 ### Allocating a dynamic array to the heap using `new`:
 
 ```
-int *pointerVariable = new int {1 , 2, 3, 4, 5};
+int *pointerVariableName = new int {1 , 2, 3, 4, 5};
 ```
 
 ### Deallocating from the heap using `delete`:
 
 ```
-delete pointerVariable;
+delete pointerVariableName;
 ```
