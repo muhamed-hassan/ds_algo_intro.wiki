@@ -16,3 +16,6 @@ int *pointerVariableName = new int[5] {1 , 2, 3, 4, 5};
 delete[] pointerVariableName; // reset the values in the allocated array
 pointerVariableName = NULL; // clearing the pointer to NULL for future use if any
 ```
+
+![Memory management in C++ on deallocating composite data types from memory](https://github.com/user-attachments/assets/3626e6f0-2a03-4a96-a021-59e5d9c71d17)
+
