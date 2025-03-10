@@ -5,7 +5,7 @@ Also it's used to allocate [composite data types](https://en.wikipedia.org/wiki/
 ## Allocating a dynamic array to the heap using `new`:
 
 ```
-int *pointerVariableName = new int[] {1 , 2, 3, 4, 5};
+int *pointerVariableName = new int[5] {1 , 2, 3, 4, 5};
 ```
 
 ![Memory management in C++ on allocating composite data types in memory](https://github.com/user-attachments/assets/f9a81ef2-f2e8-4035-ad20-c7ea9051a76b)
