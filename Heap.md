@@ -13,5 +13,6 @@ int *pointerVariableName = new int[5] {1 , 2, 3, 4, 5};
 ## Deallocating from the heap using `delete`:
 
 ```
-delete[] pointerVariableName;
+delete[] pointerVariableName; // reset the values in the allocated
+pointerVariableName = NULL; // clearing the pointer to NULL for future use if any
 ```
