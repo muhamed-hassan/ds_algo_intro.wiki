@@ -74,3 +74,8 @@ Happy learning 😉
     - What is [RAM](https://en.wikipedia.org/wiki/Random-access_memory)?
     - What is the [stack](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Heap)?
+
+***
+***
+
+![1700728-Linus-Torvalds-Quote-Talk-is-cheap-Show-me-the-code](https://github.com/user-attachments/assets/7ca13f37-fc54-4576-88a7-5f68be1eb0f3)
