@@ -57,6 +57,8 @@ What is a [lab notebook](https://en.wikipedia.org/wiki/Lab_notebook)?
 
 ![1520125122951](https://user-images.githubusercontent.com/17825804/219609750-7e9dbcc1-1f2c-4dd2-b381-47e1bae59372.png)
 
+***
+
 ![625d097cd7a6a481a3148a6a_New Flowchart (3)](https://github.com/user-attachments/assets/026385ab-115c-47ef-bebc-faec415d8cc7)
 
 ***
