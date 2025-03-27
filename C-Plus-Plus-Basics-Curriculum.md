@@ -1,5 +1,7 @@
 ![ditf3vo-4d50c6fc-18a8-4907-acff-f9b99a6b5933](https://github.com/user-attachments/assets/99157343-aec2-4423-90ba-c0287df848f0)
 
+![8151352-Hello-World-Wallpaper](https://github.com/user-attachments/assets/609a538e-842b-4cc3-9a20-a97be21bf643)
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
