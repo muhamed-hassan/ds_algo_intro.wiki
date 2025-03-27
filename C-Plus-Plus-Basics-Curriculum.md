@@ -2,6 +2,8 @@
 
 ![8151352-Hello-World-Wallpaper](https://github.com/user-attachments/assets/609a538e-842b-4cc3-9a20-a97be21bf643)
 
+***
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
