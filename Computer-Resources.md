@@ -1,6 +1,6 @@
 ![Icon PC](https://user-images.githubusercontent.com/17825804/221252161-a9de92f2-6177-42ce-83a8-7e1888c1dfee.png)
 
-# [`Computer`](https://en.wikipedia.org/wiki/Motherboard)
+# [`Computer`](https://en.wikipedia.org/wiki/Computer)
 
 ## [Algorithm complexity](https://en.wikipedia.org/wiki/Computational_complexity_theory) is defined by how to measure the 
   
