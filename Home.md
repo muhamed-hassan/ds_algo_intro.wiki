@@ -23,13 +23,17 @@
 
 # References:
 
-* [C++ Programming - wikibook](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
+* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
 
-* [A Complete Guide to Programming in C++](https://github.com/user-attachments/files/18298605/A.Complete.Guide.to.Programming.in.C%2B%2B.pdf)
+* [Computing](https://en.wikipedia.org/wiki/Computing)
 
-* [Beginning C++ Programming](https://github.com/user-attachments/files/18298615/Beginning.C%2B%2B.Programming.pdf)
+* [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
 
-* [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
+* C++ programming language
+  - [C++ programming language - wikibook](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
+  - [A Complete Guide to Programming in C++](https://github.com/user-attachments/files/18298605/A.Complete.Guide.to.Programming.in.C%2B%2B.pdf)
+  - [Beginning C++ Programming](https://github.com/user-attachments/files/18298615/Beginning.C%2B%2B.Programming.pdf)
+  - [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
 
 * [Algorithms](https://en.wikibooks.org/wiki/Algorithms)
 
