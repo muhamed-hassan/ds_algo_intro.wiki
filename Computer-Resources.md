@@ -20,6 +20,16 @@
 
 * [Network](https://en.wikipedia.org/wiki/Computer_network) usage `(IO calls over network as their number and size)`
 
+## Checking the resources consumption in action:
+
+* Windows: 
+  - use [`task manager`](https://en.wikipedia.org/wiki/Task_Manager_(Windows))
+  - use [`resource monitor`](https://en.wikipedia.org/wiki/Resource_Monitor)
+
+* Linux: 
+  - use [`ps`](https://en.wikipedia.org/wiki/Ps_(Unix))
+  - use [`netstat`](https://en.wikipedia.org/wiki/Netstat)
+
 ***
 
 [Computer](https://en.wikipedia.org/wiki/Computer) is considered the evolvement of manufactured different hardware which is a science taught inside [electronics](https://en.wikipedia.org/wiki/Electronics) section. Because hardware components are not limited to computer device only. It has other applications in real life as mentioned before.
