@@ -10,25 +10,29 @@ The values of the constants are values of an integral type known as the underlyi
 
 Each enumerator becomes a named constant of the enumeration's type (that is, name), visible in the enclosing scope, and can be used whenever constants are required.
 
+A constant shall be written in a uppercase.
+
 ***
 
 ### Example:
 
 ```
-enum Color { red, green, blue };
-Color r = red;
+enum Color { RED, GREEN, BLUE };
+Color color = RED;
  
-switch(r)
+switch(color)
 {
-    case red: 
-      std::cout << "red\n";   
+    case RED: 
+      cout << "red\n";   
       break;
-    case green: 
-      std::cout << "green\n"; 
+    case GREEN: 
+      cout << "green\n"; 
       break;
-    case blue: 
-      std::cout << "blue\n";  
+    case BLUE: 
+      cout << "blue\n";  
       break;
+    default:
+      cout << "Color is undefined\n";
 }
 ```
 
