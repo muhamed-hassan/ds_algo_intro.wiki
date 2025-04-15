@@ -79,6 +79,9 @@ Happy learning 😉
     - What is the [stack](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Heap)?
 
+* Lesson 15
+  - [ASCII characters](https://en.wikipedia.org/wiki/ASCII) 
+
 ***
 ***
 
