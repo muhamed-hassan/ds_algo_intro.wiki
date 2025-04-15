@@ -10,7 +10,7 @@ The values of the constants are values of an integral type known as the underlyi
 
 Each enumerator becomes a named constant of the enumeration's type (that is, name), visible in the enclosing scope, and can be used whenever constants are required.
 
-A constant shall be written in a uppercase.
+A constant shall be written in an uppercase form.
 
 ***
 
