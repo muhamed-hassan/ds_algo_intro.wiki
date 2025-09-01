@@ -21,6 +21,8 @@
 
 * [Overview on Data Structures and Algorithms](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Learning-Plan)
 
+* [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
+
 ***
 
 # References:
