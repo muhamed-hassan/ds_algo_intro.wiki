@@ -2,6 +2,8 @@
 
 * [Software Testing](https://en.wikipedia.org/wiki/Software_testing)
 
+* [White box testing](https://en.wikipedia.org/wiki/White-box_testing)
+
 * [Quality assurance](https://en.wikipedia.org/wiki/Quality_assurance)
 
 * [Usage in software manufacturing](https://en.wikipedia.org/wiki/Software_quality_assurance)
