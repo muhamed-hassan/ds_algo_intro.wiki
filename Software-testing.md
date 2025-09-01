@@ -9,3 +9,8 @@
 ***
 
 Note that you shall be given a **real data** to simulate actual scenarios on a system under-construction.
+
+***
+***
+
+![Santorini](https://github.com/user-attachments/assets/d751c0df-1a81-415d-a40f-517d8fb30e24)
