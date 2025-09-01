@@ -14,6 +14,8 @@
 
 * [Flow chart](https://en.wikipedia.org/wiki/Flowchart)
 
+* [Software testing](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Software-testing)
+
 * [C++ Programming Constructs](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
   - [Lab exercises](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Lab-exercises-of-C-plus%E2%80%90plus-basics)
 
