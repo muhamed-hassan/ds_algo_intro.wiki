@@ -38,6 +38,17 @@ The below are needed regardless of your development specialization on the level 
 * get an existing element
 
 ***
+
+# Development work flow:
+
+1. Receive the business requirements as a work item.
+2. Start developing it ([work item](https://github.com/muhamed-hassan/safe_planet/wiki/PM-Ticket_Template_Example)) as a part of your [JD](https://en.wikipedia.org/wiki/Job_description).
+3. Then testing it locally on your computer on a separate feature-branch.
+4. Push the work on the remote git-server to start the pull-request procedures.
+
+Check the [guideline of code review](https://github.com/muhamed-hassan/code_review_guideline/wiki).
+
+***
 ***
 
 ![giphy](https://github.com/muhamed-hassan/ds_algo_intro/assets/17825804/8f627930-f003-4f55-b11c-f8d58e4a9f31)
