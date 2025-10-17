@@ -1,3 +1,5 @@
+![40286-Poland-Tatra-MountainsPhotography-Mountain-HD-Wallpaper](https://github.com/user-attachments/assets/cc955d32-f3f5-464d-ae00-c1b4a550bb91)
+
 A **comment** is a programmer-readable note that is inserted directly into the source code of the program. Comments are ignored by the compiler and are for the programmer’s use only.
 
 In C++ there are two different styles of comments, both of which serve the same purpose. To help programmers document the code in some way.
