@@ -1,3 +1,5 @@
+![57084-mountains-clouds-landscapes-nature-snow-trees-skies-snowy-mountains-mountain-view](https://github.com/user-attachments/assets/d892e11d-482f-454e-9c41-1eb3b7c94e78)
+
 An enumeration is a distinct type whose value is restricted to a range of values, which may include several explicitly named constants ("enumerators").
 
 The values of the constants are values of an integral type known as the underlying type of the enumeration.
