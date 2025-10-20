@@ -31,9 +31,11 @@ Happy learning 😉
       - [Record data type](https://en.wikipedia.org/wiki/Record_(computer_science))
       - [Array data type](https://en.wikipedia.org/wiki/Array_(data_type))
     - [Abstract data types](https://en.wikipedia.org/wiki/Abstract_data_type)
+      - [Set](https://en.wikipedia.org/wiki/Set_(abstract_data_type))
       - [List](https://en.wikipedia.org/wiki/List_(abstract_data_type))
       - [Stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))
       - [Queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type))
+      - [Associative array](https://en.wikipedia.org/wiki/Associative_array)
 
 * Lesson 5
   - [Searching](https://en.wikipedia.org/wiki/Search_algorithm)
