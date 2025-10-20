@@ -27,3 +27,9 @@
 # [Queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type))
 
 ![1_J7yt4xlmuyUXSGnnJH3gKg](https://github.com/user-attachments/assets/c9bde851-7b3a-4493-9b9b-51bcb791ad00)
+
+***
+
+# [Associative array](https://en.wikipedia.org/wiki/Associative_array)
+
+![Associative array](https://github.com/user-attachments/assets/3b8bc5f8-de0b-4c4a-a8cc-253e055cb1e1)
