@@ -2,6 +2,12 @@
 
 ***
 
+# Prerequisites:
+
+* [Introduction to computer science](https://github.com/muhamed-hassan/introduction_to_computer_science)
+
+***
+
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [C++ Programming Constructs](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
