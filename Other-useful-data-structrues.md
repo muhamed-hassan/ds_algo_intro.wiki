@@ -4,3 +4,17 @@
 ***
 
 # [Trees](https://en.wikipedia.org/wiki/List_of_data_structures#Trees):
+
+![visual_selection30GN4F](https://github.com/user-attachments/assets/b4e843aa-8476-43c1-9edc-298efcff9f7e)
+
+![7c15bf17-435a-40a2-a6ab-3b2768d96d92](https://github.com/user-attachments/assets/8bec5206-92e3-4502-b981-73ea1cd4c4b0)
+
+![Adjacency-Matrix](https://github.com/user-attachments/assets/23cf4c96-778d-46dc-8294-f64373f9284f)
+
+![Types-of-graphs](https://github.com/user-attachments/assets/a4329f25-dda4-4cf1-ad68-d0faa4b313ba)
+
+***
+***
+
+![931197-vertical-pc-wallpaper-nature-hd-2560x1600](https://github.com/user-attachments/assets/4b383fe3-6a9f-4993-85aa-1b37307a21e6)
+
