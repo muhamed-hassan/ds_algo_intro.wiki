@@ -14,6 +14,8 @@
 
 # [Stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))
 
+![stacks-20415](https://github.com/user-attachments/assets/b9817670-0322-48de-b4bd-d97161d297a1)
+
 ***
 
 # [Queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type))
