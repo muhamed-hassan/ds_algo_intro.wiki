@@ -1,4 +1,4 @@
-# Some of non-linear data structure:
+# Some of non-linear data structures:
 
 ***
 ***
