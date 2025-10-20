@@ -14,6 +14,8 @@
 
 ## [Recursion](https://en.wikipedia.org/wiki/Recursion_(computer_science))
 
+![cpp-function-recursion-example](https://github.com/user-attachments/assets/c6f728fc-d6b3-4ec7-8ecb-88da628241dd)
+
 ***
 ***
 
