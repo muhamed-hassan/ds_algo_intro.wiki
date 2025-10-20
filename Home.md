@@ -1,4 +1,4 @@
-![14-3-1024x768](https://user-images.githubusercontent.com/17825804/219609836-37868955-45fc-4e0c-bd83-b81fcf98b7eb.png)
+![1520125122951](https://user-images.githubusercontent.com/17825804/219609750-7e9dbcc1-1f2c-4dd2-b381-47e1bae59372.png)
 
 ***
 
@@ -64,10 +64,6 @@ What is a [lab notebook](https://en.wikipedia.org/wiki/Lab_notebook)?
 ***
 
 ![giphy-2](https://github.com/user-attachments/assets/5bdf0627-3e47-45d2-9b26-4f2a388989da)
-
-***
-
-![1520125122951](https://user-images.githubusercontent.com/17825804/219609750-7e9dbcc1-1f2c-4dd2-b381-47e1bae59372.png)
 
 ***
 
