@@ -4,6 +4,12 @@
 
 ***
 
+# [Set](https://en.wikipedia.org/wiki/Set_(abstract_data_type))
+
+![set-cpp-fi](https://github.com/user-attachments/assets/ff328b35-9cf2-4388-8913-4e43f2074823)
+
+***
+
 # [List](https://en.wikipedia.org/wiki/List_(abstract_data_type))
 
 ![efficient-linked-list-usage-in-c-plus-plus-02](https://github.com/user-attachments/assets/bd7458d2-3889-44b1-a5e1-078274a57430)
