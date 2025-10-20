@@ -3,4 +3,4 @@
 ***
 ***
 
-# [Tree](https://en.wikipedia.org/wiki/Tree_(data_structure)):
+# [Trees](https://en.wikipedia.org/wiki/List_of_data_structures#Trees):
