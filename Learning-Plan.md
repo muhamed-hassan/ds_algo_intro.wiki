@@ -20,6 +20,7 @@ Happy learning 😉
 
 * Lesson 3
   - [Overview about Data Structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
+  - [Anatomy of linear data structures](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Anatomy-of-linear-data-structures)
   - [Common Data Structures Operations](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Common-Data-Structure-Operations)
 
 * Lesson 4
