@@ -27,9 +27,7 @@
   - [Beginning C++ Programming](https://github.com/user-attachments/files/18298615/Beginning.C%2B%2B.Programming.pdf)
   - [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
 
-* [Algorithms](https://en.wikibooks.org/wiki/Algorithms)
-
-* [Data Structures](https://en.wikibooks.org/wiki/Data_Structures)
+* [Algorithms](https://en.wikibooks.org/wiki/Algorithms) and [data structures](https://en.wikibooks.org/wiki/Data_Structures)
 
 ***
 
