@@ -16,6 +16,8 @@
 
 ![cpp-function-recursion-example](https://github.com/user-attachments/assets/c6f728fc-d6b3-4ec7-8ecb-88da628241dd)
 
+![example-of-dynamic-programming](https://github.com/user-attachments/assets/f8a93601-9d24-43fc-891b-fcbbce04e652)
+
 ***
 ***
 
