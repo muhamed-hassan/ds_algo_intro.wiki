@@ -17,6 +17,8 @@
 
 * [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
 
+* [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
+
 ***
 
 # References:
