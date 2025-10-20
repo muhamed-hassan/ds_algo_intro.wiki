@@ -49,8 +49,6 @@
   - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
   - [Example in action](https://github.com/muhamed-hassan/ds_algo_intro/wiki/how-to-run-the-app-using-main-(-))
 
-* [Discrete mathematics](https://en.wikibooks.org/wiki/Discrete_Mathematics)
-
 ***
 
 If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Engineering) undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
