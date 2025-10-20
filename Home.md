@@ -4,20 +4,6 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* [Inductive Reasoning](https://en.wikipedia.org/wiki/Inductive_reasoning)
-
-* [Discrete Mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics)
-  - [Boolean algebra](https://en.wikibooks.org/wiki/Abstract_Algebra/Boolean_algebra)
-  - [Logic](https://en.wikibooks.org/wiki/Discrete_Mathematics/Logic)
-
-* [Computer Program](https://en.wikipedia.org/wiki/Computer_program)
-
-* [Flow chart](https://en.wikipedia.org/wiki/Flowchart)
-
-* [Software development](https://en.wikipedia.org/wiki/Software_development)
-
-* [Software testing](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Software-testing)
-
 * [C++ Programming Constructs](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
   - [Lab exercises](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Lab-exercises-of-C-plus%E2%80%90plus-basics)
 
@@ -29,12 +15,6 @@
 
 # References:
 
-* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
-
-* [Computing](https://en.wikipedia.org/wiki/Computing)
-
-* [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
-
 * C++ programming language
   - [C++ programming language - wikibook](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
   - [A Complete Guide to Programming in C++](https://github.com/user-attachments/files/18298605/A.Complete.Guide.to.Programming.in.C%2B%2B.pdf)
@@ -44,10 +24,6 @@
 * [Algorithms](https://en.wikibooks.org/wiki/Algorithms)
 
 * [Data Structures](https://en.wikibooks.org/wiki/Data_Structures)
-
-* [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
-  - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
-  - [Example in action](https://github.com/muhamed-hassan/ds_algo_intro/wiki/how-to-run-the-app-using-main-(-))
 
 ***
 
