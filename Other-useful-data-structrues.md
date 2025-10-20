@@ -1,9 +1,6 @@
 # Some of non-linear data structures:
 
-***
-***
-
-# [Trees](https://en.wikipedia.org/wiki/List_of_data_structures#Trees):
+## [Trees](https://en.wikipedia.org/wiki/List_of_data_structures#Trees):
 
 ![visual_selection30GN4F](https://github.com/user-attachments/assets/b4e843aa-8476-43c1-9edc-298efcff9f7e)
 
@@ -12,6 +9,10 @@
 ![Adjacency-Matrix](https://github.com/user-attachments/assets/23cf4c96-778d-46dc-8294-f64373f9284f)
 
 ![Types-of-graphs](https://github.com/user-attachments/assets/a4329f25-dda4-4cf1-ad68-d0faa4b313ba)
+
+***
+
+## [Recursion](https://en.wikipedia.org/wiki/Recursion_(computer_science))
 
 ***
 ***
