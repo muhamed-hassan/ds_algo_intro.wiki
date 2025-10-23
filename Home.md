@@ -21,6 +21,10 @@
 
 ***
 
+[Source code](https://en.wikipedia.org/wiki/Source_code) [file](https://en.wikipedia.org/wiki/Computer_file) has [extension](https://en.wikipedia.org/wiki/Filename_extension) of `.cpp`
+
+***
+
 # References:
 
 * C++ programming language
