@@ -23,6 +23,8 @@
 
 [Source code](https://en.wikipedia.org/wiki/Source_code) [file](https://en.wikipedia.org/wiki/Computer_file) has [extension](https://en.wikipedia.org/wiki/Filename_extension) of `.cpp`
 
+[Compiler](https://en.wikipedia.org/wiki/Compiler) transforms the source code into [object code](https://en.wikipedia.org/wiki/Object_code) that is called the [executable](https://en.wikipedia.org/wiki/Executable)
+
 ***
 
 # References:
