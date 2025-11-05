@@ -18,7 +18,7 @@ Happy learning 😉
   - [Overview](https://en.wikipedia.org/wiki/C%2B%2B)
    
 * Lesson 2
-  - Hello World to Programming
+  - Hello world to programming
     - [Hello World - Writing, Compiling and Running a C++ Program](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Hello_World_-_Writing,_Compiling_and_Running_a_C++_Program)
     - [Your First C++ Program Explained](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Your_First_C++_Program_Explained)
     - [Modifications to the Above Program](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#Modifications_to_the_Above_Program)
@@ -43,7 +43,7 @@ Happy learning 😉
   - [Flow of control](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control)
     - [Conditionals](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Conditionals)
     - [Loops (while, for)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Loops_(iterations)) 
-    - break and continue
+      - break and continue
   - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Iterations)
   
 * Lesson 6
