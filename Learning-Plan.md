@@ -11,17 +11,17 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [Introduction to Algorithms](https://en.wikibooks.org/wiki/Algorithms/Introduction)
+  - [Introduction to algorithms](https://en.wikibooks.org/wiki/Algorithms/Introduction)
 
 * Lesson 2
-  - [Algorithm Analysis](https://en.wikibooks.org/wiki/Algorithms/Mathematical_Background)
-  - [Asymptotic Notation](https://en.wikibooks.org/wiki/Data_Structures/Asymptotic_Notation)
-  - [Big O Complexity Chart](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Big-O-Complexity-Chart)
+  - [Algorithm analysis](https://en.wikibooks.org/wiki/Algorithms/Mathematical_Background)
+  - [Asymptotic notation](https://en.wikibooks.org/wiki/Data_Structures/Asymptotic_Notation)
+  - [Big O complexity chart](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Big-O-Complexity-Chart)
 
 * Lesson 3
-  - [Overview about Data Structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
+  - [Overview about data structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
   - [Anatomy of linear data structures](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Anatomy-of-linear-data-structures)
-  - [Common Data Structures Operations](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Common-Data-Structure-Operations)
+  - [Common data structures operations](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Common-Data-Structure-Operations)
 
 * Lesson 4
   - [Data types](https://en.wikipedia.org/wiki/List_of_data_structures#Data_types)
