@@ -26,21 +26,24 @@ Happy learning 😉
     - [I/O Streams](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples#I/O_Streams)
 
 * Lesson 3
-  - [Variables](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables)
   - [Data types](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type)
-  - [Type casting](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Type_Casting) 
+  - [Variables](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables)
   - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Variables_and_types)
   
 * Lesson 4
   - [Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators)
-    - [Arithmetic Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators#Arithmetic_operators)
-    - [Logical Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators/Logical_Operators)
-    - [Conditional Operators](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Variables/Operators/Conditional_Operators)
+    - Assignment: `=`
+    - Arithmetic: `+, -, *, /, %`
+    - Comparison: `==, !=, >, >=, <, <=` 
+    - Logical: `&&, ||`
+    - Unary operators: `++, --`
+    - Operators precedence
  
 * Lesson 5 
   - [Flow of control](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control)
-    - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Conditionals)
-    - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Loops_(iterations)) 
+    - [Conditionals](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Conditionals)
+    - [Loops (while, for)](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control#Loops_(iterations)) 
+    - break and continue
   - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Iterations)
   
 * Lesson 6
@@ -49,6 +52,10 @@ Happy learning 😉
   
 * Lesson 7
   - [Arrays](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Operators/Arrays) 
+    - 1 dimensional array
+      - how to declare it
+      - how to initialize it
+      - how to loop through it
   - [`Exercises`](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Exercises/Static_arrays)
   
 * Lesson 8
