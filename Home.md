@@ -10,10 +10,10 @@
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* [C++ Programming Constructs](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
+* [C++ programming constructs](https://github.com/muhamed-hassan/ds_algo_intro/wiki/C-Plus-Plus-Basics-Curriculum)
   - [Lab exercises](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Lab-exercises-of-C-plus%E2%80%90plus-basics)
 
-* [Overview on Data Structures and Algorithms](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Learning-Plan)
+* [Overview on data structures and algorithms](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Learning-Plan)
 
 * [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
 
@@ -31,8 +31,8 @@
 
 * C++ programming language
   - [C++ programming language - wikibook](https://en.wikibooks.org/wiki/C%2B%2B_Programming)
-  - [A Complete Guide to Programming in C++](https://github.com/user-attachments/files/18298605/A.Complete.Guide.to.Programming.in.C%2B%2B.pdf)
-  - [Beginning C++ Programming](https://github.com/user-attachments/files/18298615/Beginning.C%2B%2B.Programming.pdf)
+  - [A complete guide to programming in C++](https://github.com/user-attachments/files/18298605/A.Complete.Guide.to.Programming.in.C%2B%2B.pdf)
+  - [Beginning C++ programming](https://github.com/user-attachments/files/18298615/Beginning.C%2B%2B.Programming.pdf)
   - [A tour of C++](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view?usp=share_link)
 
 * [Algorithms](https://en.wikibooks.org/wiki/Algorithms) and [data structures](https://en.wikibooks.org/wiki/Data_Structures)
