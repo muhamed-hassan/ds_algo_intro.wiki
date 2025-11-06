@@ -70,28 +70,38 @@ Happy learning 😉
 
 * Lesson 11
   - [File organization](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/File_Organization)
-    - **Chapter 3 of Modularity** in this [book](https://drive.google.com/file/d/1RF1ubxr6hZbAY9TLUlIh86_duoyfrlMl/view)
-      - Page 58 to Page 77
+    - OS topics about files handling:
+      - What is a [file](https://en.wikipedia.org/wiki/File_system)?
+      - What is a [file format](https://en.wikipedia.org/wiki/File_format)?
+      - What is a [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
+    - File handling:
+      - How to create file?
+      - How to delete a file?
+      - How to read a file?
+      - How to write to a file?
+
+* Lesson 12
   - [Compiler](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler)
     - [Preprocessor](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler/Preprocessor)
     - [Linker](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Compiler/Linker)
 
-* Lesson 12
+* Lesson 13
   - [Enumeration](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Enumeration)
 
-* Lesson 13
-  - [Comments](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Comments)
-
 * Lesson 14
+  - [Comments](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Comments)
+  - [Reserved keywords](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Keywords)
+
+* Lesson 15
   - Memory management
     - What is [RAM](https://en.wikipedia.org/wiki/Random-access_memory)?
     - What is the [stack](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Heap)?
 
-* Lesson 15
+* Lesson 16
   - [ASCII characters](https://en.wikipedia.org/wiki/ASCII) 
 
-* Lesson 16
+* Lesson 17
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
     - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
     - [Example in action](https://github.com/muhamed-hassan/ds_algo_intro/wiki/how-to-run-the-app-using-main-(-))
