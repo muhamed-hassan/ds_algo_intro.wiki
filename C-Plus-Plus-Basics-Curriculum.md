@@ -38,6 +38,7 @@ Happy learning 😉
     - Logical: `&&, ||`
     - Unary operators: `++, --`
     - Operators precedence
+  - [Truth table](https://en.wikipedia.org/wiki/Truth_table)
  
 * Lesson 5 
   - [Flow of control](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Statements/Flow_Control)
