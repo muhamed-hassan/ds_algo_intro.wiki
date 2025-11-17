@@ -90,19 +90,23 @@ Happy learning 😉
   - [Enumeration](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Enumeration)
 
 * Lesson 14
-  - [Comments](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Comments)
-  - [Reserved keywords](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Programming_Languages/C%2B%2B/Code/Keywords)
+  - STL
+  - Templates
 
 * Lesson 15
+  - [Comments](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Comments)
+  - [Reserved keywords](https://en.cppreference.com/w/cpp/keyword)
+
+* Lesson 16
   - Memory management
     - What is [RAM](https://en.wikipedia.org/wiki/Random-access_memory)?
     - What is the [stack](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Heap)?
 
-* Lesson 16
+* Lesson 17
   - [ASCII characters](https://en.wikipedia.org/wiki/ASCII) 
 
-* Lesson 17
+* Lesson 18
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
     - [C++ Section](https://en.wikipedia.org/wiki/Entry_point#C_and_C++) => Just ignore others and focus on C++ one while reading but don't skip the introduction to understand more details regarding the application's entry point
     - [Example in action](https://github.com/muhamed-hassan/ds_algo_intro/wiki/how-to-run-the-app-using-main-(-))
