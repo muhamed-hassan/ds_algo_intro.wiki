@@ -41,7 +41,6 @@ Happy learning 😉
 
 * Lesson 5
   - [Searching](https://en.wikipedia.org/wiki/Search_algorithm)
-    - [Linear search](https://en.wikipedia.org/wiki/Linear_search)
 
 * Lesson 6
   - [Sorting](https://en.wikipedia.org/wiki/Sorting_algorithm)
