@@ -4,6 +4,8 @@
 
 Open lessons by order, then check the added links to start on.
 
+[Check the algorithms and data structures references section](https://github.com/muhamed-hassan/ds_algo_intro/wiki#references) to get more information about the required topics.
+
 Happy learning 😉
 
 ***
