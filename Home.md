@@ -18,6 +18,8 @@
 
 * [Algorithms](https://en.wikibooks.org/wiki/Algorithms) and [data structures](https://en.wikibooks.org/wiki/Data_Structures)
 
+* [Data structures and algorithm analysis in C++](https://github.com/user-attachments/files/23578357/Data.atructures.and.algorithm.analysis.in.C%2B%2B.pdf)
+
 ***
 
 If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Engineering) undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
