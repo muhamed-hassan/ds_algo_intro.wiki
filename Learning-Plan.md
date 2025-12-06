@@ -40,3 +40,7 @@ Happy learning 😉
 
 * Lesson 6
   - [Sorting](https://en.wikipedia.org/wiki/Sorting_algorithm)
+
+***
+
+![1726788010806](https://github.com/user-attachments/assets/3849dff6-6f23-427e-9581-7e7113fbc460)
