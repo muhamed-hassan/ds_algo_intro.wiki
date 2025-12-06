@@ -16,8 +16,6 @@
 
 # References:
 
-* [Algorithms](https://en.wikibooks.org/wiki/Algorithms) and [data structures](https://en.wikibooks.org/wiki/Data_Structures)
-
 * [Data structures and algorithm analysis in C++](https://github.com/user-attachments/files/23578357/Data.atructures.and.algorithm.analysis.in.C%2B%2B.pdf)
 
 * [Data structures and algorithms in C++](https://github.com/user-attachments/files/23578445/Data.structures.and.algorithms.in.C%2B%2B.pdf)
