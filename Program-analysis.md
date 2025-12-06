@@ -4,6 +4,8 @@ A basic way of thinking to write simple small programs, then this way will grow 
 
 [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle) and [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) methodologies are used during coding the below examples for better analysis and easy way of thinking to start writing clean code later.
 
+[Full contents of main.cpp](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Full-contents-of-main.cpp)
+
 ```
 int main() {
 
