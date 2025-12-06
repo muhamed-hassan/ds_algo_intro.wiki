@@ -4,6 +4,8 @@
 
 # Prerequisites:
 
+* [Discrete mathematics](https://github.com/muhamed-hassan/discrete-mathematics)
+
 * [Basics of C++ programming language](https://github.com/muhamed-hassan/basics-of-cpp)
 
 ***
