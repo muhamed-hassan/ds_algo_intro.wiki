@@ -2,7 +2,7 @@
 
 # [`Computer`](https://en.wikipedia.org/wiki/Computer)
 
-## [Algorithm complexity](https://en.wikipedia.org/wiki/Computational_complexity_theory) is defined by how to measure the 
+## Algorithm complexity is defined by how to measure the 
   
 * `efficiency` which is defined as not consuming a lot of money 💰 AKA `fucken `[`electricity ⚡ consumption`](https://en.wikipedia.org/wiki/Electricity_pricing) and [`bare metal hardware`](https://en.wikipedia.org/wiki/Bare_machine)` usage` 😁 by less usage of [machine's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) as much as we can along the time and
       - always teach yourself how to write efficient code by cutting down unnecessary written code as simplifying mathematical steps
