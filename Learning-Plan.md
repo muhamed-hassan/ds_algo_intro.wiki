@@ -13,12 +13,10 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [Introduction to algorithms](https://en.wikibooks.org/wiki/Algorithms/Introduction)
+  - [What are the computer resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources)
 
 * Lesson 2
-  - [Algorithm analysis](https://en.wikibooks.org/wiki/Algorithms/Mathematical_Background)
-  - [Asymptotic notation](https://en.wikibooks.org/wiki/Data_Structures/Asymptotic_Notation)
-  - [Big O complexity chart](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Big-O-Complexity-Chart)
+
 
 * Lesson 3
   - [Overview about data structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
