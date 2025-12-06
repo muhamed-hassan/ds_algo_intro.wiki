@@ -13,7 +13,7 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [What are the computer resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources)
+  - [What are the computer resources?](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources)
 
 * Lesson 2
 
