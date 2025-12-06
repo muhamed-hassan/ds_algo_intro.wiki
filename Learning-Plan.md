@@ -16,12 +16,10 @@ Happy learning 😉
   - [What are the computer resources?](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources)
 
 * Lesson 2
-
+  - [Program analysis](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Program-analysis)
 
 * Lesson 3
-  - [Overview about data structures](https://en.wikibooks.org/wiki/Data_Structures/Introduction)
   - [Anatomy of linear data structures](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Anatomy-of-linear-data-structures)
-  - [Common data structures operations](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Common-Data-Structure-Operations)
 
 * Lesson 4
   - [Data types](https://en.wikipedia.org/wiki/List_of_data_structures#Data_types)
