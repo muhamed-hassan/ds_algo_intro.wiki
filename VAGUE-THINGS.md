@@ -19,6 +19,12 @@
 ![example-of-dynamic-programming](https://github.com/user-attachments/assets/2a88bdcd-9a1e-4b17-baa1-8f93418d37da)
 
 ***
+
+## [Big O notation](https://en.wikipedia.org/wiki/Big_O_notation)
+
+![image](https://user-images.githubusercontent.com/17825804/212032334-81fafb08-923b-432d-84f6-5c1fbe6ef43b.png)
+
+***
 ***
 
 ![931197-vertical-pc-wallpaper-nature-hd-2560x1600](https://github.com/user-attachments/assets/4b383fe3-6a9f-4993-85aa-1b37307a21e6)
