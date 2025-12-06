@@ -4,4 +4,4 @@
 
 ***
 
-### [Other vague things 🦄 that are made by scientists 🤡 🏳️‍🌈 that are still under discover 😱](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Other-useful-data-structrues)
+### [Other vague things 🦄 that are made by scientists 🤡 🏳️‍🌈 that are still under discover 😱](https://github.com/muhamed-hassan/ds_algo_intro/wiki/VAGUE-THINGS)
