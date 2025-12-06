@@ -4,7 +4,7 @@
 
 ## Algorithm complexity is defined by how to measure the 
   
-* `efficiency` which is defined as not consuming a lot of money 💰 AKA `fucken `[`electricity ⚡ consumption`](https://en.wikipedia.org/wiki/Electricity_pricing) and [`bare metal hardware`](https://en.wikipedia.org/wiki/Bare_machine)` usage` 😁 by less usage of [machine's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) as much as we can along the time and
+* `efficiency` which is defined as not consuming a lot of money 💰 AKA `fucken `[`electricity ⚡ consumption`](https://en.wikipedia.org/wiki/Electricity_pricing) and [`bare metal hardware`](https://en.wikipedia.org/wiki/Bare_machine)` usage` 😁 by less usage of machine's (computer) resources as much as we can along the time and
       - always teach yourself how to write efficient code by cutting down unnecessary written code as simplifying mathematical steps
       - try along the time when coding a certain thing to write a code that does not consume a lot of those [**4 machine's resources**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources#points-to-take-care-of-during-development-aka-what-your-code-shall-be-done-as-a-part-of-a-software-under-development-) which translates in action to electricity consumption
   
