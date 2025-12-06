@@ -1,4 +1,3 @@
-* [Program analysis](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Program-analysis)
 * [Life needs to work as a software developer](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Life-needs-to-work-as-a-software-developer)
 
 ***
