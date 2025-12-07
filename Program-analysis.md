@@ -4,35 +4,14 @@ A basic way of thinking to write simple small programs, then this way will grow 
 
 [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle) and [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) methodologies are used during coding the below examples for better analysis and easy way of thinking to start writing clean code later.
 
-[Full contents of main.cpp](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Full-contents-of-main.cpp)
-
-```
-int main() {
-
-    // Start on the first lesson
-    cout << "Hello world!" << endl;
-
-
-    /** Move to here later and comment/uncomment one-function-call by one */
-    //displayProgramOneAnalysis();
-    //displayProgramTwoAnalysis();
-    //displayProgramThreeAnalysis();
-    //displayProgramFourAnalysis();
-    //displayProgramFiveAnalysis();
-    //displayProgramSixAnalysis();
-    //displayProgramSevenAnalysis();
-    //displayProgramEightAnalysis();
-
-    return 0;
-}
-```
+Code example in [C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-example-in-CPP), Java, C# and JavaScript.
 
 ***
 ***
 
 # Used algorithm (applied logical steps) to solve the given problem: 
 
-### Applied logical steps on example 1:
+### Applied logical steps on example 1 `displayProgramOneAnalysis()`:
 
 * [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
   - receive the value of `radius` as a positive [**decimal fraction number**](https://en.wikipedia.org/wiki/Decimal#Decimal_fractions) that will be stored later in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
@@ -50,32 +29,9 @@ int main() {
   - display the calculated value of `area` as "area = computedValueOfArea"
   - display the calculated value of `circumference` as "circumference = computedValueOfCircumference"
 
-```
-void displayProgramOneAnalysis() {
-    /*
-    Problem definition:
-    *******************
-    Write a program that asks the user to enter the radius of a circle and then
-    computes and displays the circle's area and circumference
-    */
-
-    // Inputs => assume it has been entered via the user
-    float radius = 5.5;
-
-    // Processing
-    float bi = 3.14159;
-    float area = bi * radius * radius;
-    float circumference = 2 * bi * radius;
-
-    // Outputs
-    cout << "area = " << area << endl;
-    cout << "circumference = " << circumference << endl;
-}
-```
-
 ***
 
-### Applied logical steps on example 2:
+### Applied logical steps on example 2 `displayProgramTwoAnalysis()`:
 
 * [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
   - receive the value of `miles` as a positive [**integer number**](https://en.wikipedia.org/wiki/Integer) that will be stored later in a variable that is defined as an [**integer number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
@@ -87,29 +43,9 @@ void displayProgramOneAnalysis() {
 * [3] Displaying the results after processing them properly to the user using `some sort of output-mechanism` that are attached to the computer
   - display "recievedValueOfMiles miles is computedValueOfKilometers kilometers"
 
-```
-void displayProgramTwoAnalysis() {
-    /*
-    Problem definition:
-    *******************
-    Write a program that reads a mile from the console, and converts it
-    to kilometers, and displays the result
-    */
-
-    // Inputs => assume it has been entered via the user
-    int miles = 96;
-
-    // Processing
-    float kilometers = 1.6 * miles;
-
-    // Outputs
-    cout << miles << " miles is " << kilometers << " kilometers" << endl;
-}
-```
-
 ***
 
-### Applied logical steps on example 3:
+### Applied logical steps on example 3 `displayProgramThreeAnalysis()`:
 
 * [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
   - receive the value of `balance` as a positive [**integer number**](https://en.wikipedia.org/wiki/Integer) that will be stored later in a variable that is defined as an [**integer number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
@@ -123,27 +59,6 @@ void displayProgramTwoAnalysis() {
 
 * [3] Displaying the results after processing them properly to the user using `some sort of output-mechanism` that are attached to the computer
   - display "The interest is computedValueOfInterest"
-
-```
-void displayProgramThreeAnalysis() {
-    /*
-    Problem definition:
-    *******************
-    Write a program that reads the balance and the annual percentage interest rate
-    and displays the interest for the next month.
-    */
-
-    // Inputs => assume they have been entered via the user
-    int balance = 1000;
-    float annualInterestRate = 3.5;
-
-    // Processing
-    float interest = balance * (annualInterestRate / 1200);
-
-    // Outputs
-    cout << "The interest is " << interest << endl;
-}
-```
 
 ***
 
