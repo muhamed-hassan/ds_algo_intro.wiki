@@ -41,6 +41,10 @@
 
 ***
 
+![424959924-026385ab-115c-47ef-bebc-faec415d8cc7](https://github.com/user-attachments/assets/0b4b504a-098d-4d10-ac73-fabad3be57eb)
+
+***
+
 [Life needs to work as a software developer 🌍 ✅ 💯](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Life-needs-to-work-as-a-software-developer)
 
 ***
