@@ -24,6 +24,8 @@
 
 ![example-of-dynamic-programming](https://github.com/user-attachments/assets/2a88bdcd-9a1e-4b17-baa1-8f93418d37da)
 
+![backtracking](https://github.com/user-attachments/assets/733e3056-f292-46b2-9771-f9f9740021e7)
+
 ***
 
 
