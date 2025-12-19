@@ -26,6 +26,8 @@
 
 ![backtracking](https://github.com/user-attachments/assets/733e3056-f292-46b2-9771-f9f9740021e7)
 
+![permutations_i](https://github.com/user-attachments/assets/9cab01fd-5ee5-494c-90ba-1bf9dffb03e9)
+
 ***
 
 ![9904df908b9187e5b287ac184d70f7f23d302953-3720x2160](https://github.com/user-attachments/assets/66aafa5b-8a86-4773-9a3a-744d31ea4c06)
