@@ -1,3 +1,9 @@
+# [Big O notation](https://en.wikipedia.org/wiki/Big_O_notation)
+
+![image](https://user-images.githubusercontent.com/17825804/212032334-81fafb08-923b-432d-84f6-5c1fbe6ef43b.png)
+
+***
+
 # Some of non-linear data structures:
 
 ## [Trees](https://en.wikipedia.org/wiki/List_of_data_structures#Trees):
@@ -12,7 +18,7 @@
 
 ***
 
-## [Recursion](https://en.wikipedia.org/wiki/Recursion_(computer_science))
+# [Recursion](https://en.wikipedia.org/wiki/Recursion_(computer_science))
 
 ![cpp-function-recursion-example](https://github.com/user-attachments/assets/c6f728fc-d6b3-4ec7-8ecb-88da628241dd)
 
@@ -20,12 +26,7 @@
 
 ***
 
-## [Big O notation](https://en.wikipedia.org/wiki/Big_O_notation)
 
-![image](https://user-images.githubusercontent.com/17825804/212032334-81fafb08-923b-432d-84f6-5c1fbe6ef43b.png)
 
-***
-***
 
-![931197-vertical-pc-wallpaper-nature-hd-2560x1600](https://github.com/user-attachments/assets/4b383fe3-6a9f-4993-85aa-1b37307a21e6)
 
