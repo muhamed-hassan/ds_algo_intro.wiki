@@ -5,8 +5,6 @@ public class Examples {
 
     public static void Main(string[] args) {
 
-        //Console.WriteLine("Hello world!");
-
         Examples examples = new Examples();
 
         /** Move to here later and comment/uncomment one-function-call by one */
