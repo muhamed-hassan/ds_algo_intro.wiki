@@ -40,8 +40,8 @@ public class Examples {
         float circumference = 2 * bi * radius;
 
         // Outputs
-        System.out.println("area = " + area);
-        System.out.println("circumference = " + circumference);
+        // area = calculated value of area
+        // circumference = calculated value of circumference
     }
 
     public void displayProgramTwoAnalysis() {
@@ -59,7 +59,8 @@ public class Examples {
         float kilometers = 1.6 * miles;
 
         // Outputs
-        System.out.println(miles + " miles is " + kilometers + " kilometers");
+        // miles = calculated value of miles 
+        // kilometers = calculated value of kilometers 
     }
 
     public void displayProgramThreeAnalysis() {
@@ -78,7 +79,7 @@ public class Examples {
         float interest = balance * (annualInterestRate / 1200);
 
         // Outputs
-        System.out.println("The interest is " + interest);
+        // interest = calculated value of interest
     }
 
     public void displayProgramFourAnalysis() {
@@ -107,7 +108,7 @@ public class Examples {
         float netSalary = grossSalary - (socialSecurityTax + federalTax + stateTax);
 
         // Outputs
-        System.out.println("Your net salary is " + netSalary);
+        // net salary = calculated value of netSalary
     }
 
     public void displayProgramFiveAnalysis() {
@@ -141,6 +142,7 @@ public class Examples {
 
         // Outputs
         System.out.println("Your grade is " + grade);
+        // grade  = calculated value of grade 
     }
 
     public void displayProgramSixAnalysis() {
@@ -181,13 +183,16 @@ public class Examples {
         }
 
         // Outputs
+        /*        
+        String result; 
         if (divisionByZeroError) {
-            System.out.println("Division be zero is not allowed");
+            result = "Division be zero is not allowed";
         } else if (undefinedMathOperatorError) {
-            System.out.println("Undefined math operator where it should be one of +, -, /, or *");
+            result = "Undefined math operator where it should be one of +, -, /, or *";
         } else {
-            System.out.println("Result is " + result);
+            result = calculated value of result;
         }
+        */
     }
 
 }
