@@ -35,8 +35,8 @@ function displayProgramOneAnalysis() {
     var circumference = 2 * bi * radius;
 
     // Outputs
-    console.log("area = " + area);
-    console.log("circumference = " + circumference);
+    // area = calculated value of area
+    // circumference = calculated value of circumference
 }
 
 function displayProgramTwoAnalysis() {
@@ -54,7 +54,8 @@ function displayProgramTwoAnalysis() {
     var kilometers = 1.6 * miles;
 
     // Outputs
-    console.log(miles + " miles is " + kilometers + " kilometers");
+    // miles = calculated value of miles 
+    // kilometers = calculated value of kilometers
 }
 
 function displayProgramThreeAnalysis() {
@@ -73,7 +74,7 @@ function displayProgramThreeAnalysis() {
     var interest = balance * (annualInterestRate / 1200);
 
     // Outputs
-    console.log("The interest is " + interest);
+    // interest = calculated value of interest
 }
 
 function displayProgramFourAnalysis() {
@@ -102,7 +103,7 @@ function displayProgramFourAnalysis() {
     var netSalary = grossSalary - (socialSecurityTax + federalTax + stateTax);
 
     // Outputs
-    console.log("Your net salary is " + netSalary);
+    // net salary = calculated value of netSalary
 }
 
 function displayProgramFiveAnalysis() {
@@ -135,7 +136,7 @@ function displayProgramFiveAnalysis() {
     }
 
     // Outputs
-    console.log("Your grade is " + grade);
+    // grade  = calculated value of grade
 }
 
 function displayProgramSixAnalysis() {
@@ -176,12 +177,15 @@ function displayProgramSixAnalysis() {
     }
 
     // Outputs
+    /*        
+    var result; 
     if (divisionByZeroError) {
-        console.log("Division be zero is not allowed");
+        result = "Division be zero is not allowed";
     } else if (undefinedMathOperatorError) {
-        console.log("Undefined math operator where it should be one of +, -, /, or *");
+        result = "Undefined math operator where it should be one of +, -, /, or *";
     } else {
-        console.log("Result is " + result);
+        result = calculated value of result;
     }
+    */
 }
 ```
