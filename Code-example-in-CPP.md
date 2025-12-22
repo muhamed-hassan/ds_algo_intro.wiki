@@ -10,8 +10,6 @@ void displayProgramThreeAnalysis();
 void displayProgramFourAnalysis();
 void displayProgramFiveAnalysis();
 void displayProgramSixAnalysis();
-void displayProgramSevenAnalysis();
-void displayProgramEightAnalysis();
 
 
 /** ************************************************************************** */
@@ -28,8 +26,6 @@ int main() {
     //displayProgramFourAnalysis();
     //displayProgramFiveAnalysis();
     //displayProgramSixAnalysis();
-    //displayProgramSevenAnalysis();
-    //displayProgramEightAnalysis();
 
     return 0;
 }
@@ -205,56 +201,6 @@ void displayProgramSixAnalysis() {
         cout << "Undefined math operator where it should be one of +, -, /, or *" << endl;
     } else {
         cout << "Result is " << result << endl;
-    }
-}
-
-void displayProgramSevenAnalysis() {
-    /*
-    Problem definition:
-    *******************
-    Find the sum of all the elements in an array
-    */
-
-    // Inputs => assume they have been entered via the user
-    int dataSize = 10;
-    int data[] = { 1, 5, 10, 2, 3, 7, 6, 4, 8, 9 };
-
-    // Processing
-    int sum = 0;
-    for (int cursor = 0; cursor < dataSize; cursor++) {
-        sum += data[cursor];
-    }
-
-    // Outputs
-    cout << "Sum is " << sum << endl;
-}
-
-void displayProgramEightAnalysis() {
-    /*
-    Problem definition:
-    *******************
-    Check if a value do exist in an array or not
-    */
-
-    // Inputs => assume they have been entered via the user
-    int valueToBeSearched = 3;
-    int dataSize = 10;
-    int data[] = { 1, 5, 10, 2, 3, 7, 6, 4, 8, 9 };
-
-    // Processing
-    bool valueToBeSearchedExisted = false;
-    for (int cursor = 0; cursor < dataSize; cursor++) {
-        if (data[cursor] == valueToBeSearched) {
-            valueToBeSearchedExisted = true;
-            break;
-        }
-    }
-
-    // Outputs
-    if (valueToBeSearchedExisted) {
-        cout << valueToBeSearched << " do exist " << endl;
-    } else {
-        cout << valueToBeSearched << " do not exist " << endl;
     }
 }
 ```
