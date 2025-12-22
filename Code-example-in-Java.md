@@ -141,7 +141,6 @@ public class Examples {
         }
 
         // Outputs
-        System.out.println("Your grade is " + grade);
         // grade  = calculated value of grade 
     }
 
