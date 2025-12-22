@@ -40,8 +40,8 @@ public class Examples {
         float circumference = 2 * bi * radius;
 
         // Outputs
-        Console.WriteLine("area = " + area);
-        Console.WriteLine("circumference = " + circumference);
+        // area = calculated value of area
+        // circumference = calculated value of circumference
     }
 
     public void DisplayProgramTwoAnalysis() {
@@ -59,7 +59,8 @@ public class Examples {
         float kilometers = 1.6 * miles;
 
         // Outputs
-        Console.WriteLine(miles + " miles is " + kilometers + " kilometers");
+        // miles = calculated value of miles 
+        // kilometers = calculated value of kilometers 
     }
 
     public void DisplayProgramThreeAnalysis() {
@@ -78,7 +79,7 @@ public class Examples {
         float interest = balance * (annualInterestRate / 1200);
 
         // Outputs
-        Console.WriteLine("The interest is " + interest);
+        // interest = calculated value of interest
     }
 
     public void DisplayProgramFourAnalysis() {
@@ -107,7 +108,7 @@ public class Examples {
         float netSalary = grossSalary - (socialSecurityTax + federalTax + stateTax);
 
         // Outputs
-        Console.WriteLine("Your net salary is " + netSalary);
+        // net salary = calculated value of netSalary
     }
 
     public void DisplayProgramFiveAnalysis() {
@@ -140,7 +141,7 @@ public class Examples {
         }
 
         // Outputs
-        Console.WriteLine("Your grade is " + grade);
+        // grade  = calculated value of grade
     }
 
     public void DisplayProgramSixAnalysis() {
@@ -181,13 +182,16 @@ public class Examples {
         }
 
         // Outputs
+        /*        
+        string result; 
         if (divisionByZeroError) {
-            Console.WriteLine("Division be zero is not allowed");
+            result = "Division be zero is not allowed";
         } else if (undefinedMathOperatorError) {
-            Console.WriteLine("Undefined math operator where it should be one of +, -, /, or *");
+            result = "Undefined math operator where it should be one of +, -, /, or *";
         } else {
-            Console.WriteLine("Result is " + result);
+            result = calculated value of result;
         }
+        */
     }
 
 }
