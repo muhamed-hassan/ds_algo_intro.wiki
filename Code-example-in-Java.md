@@ -16,8 +16,6 @@ public class Examples {
         //examples.displayProgramFourAnalysis();
         //examples.displayProgramFiveAnalysis();
         //examples.displayProgramSixAnalysis();
-        //examples.displayProgramSevenAnalysis();
-        //examples.displayProgramEightAnalysis();
     }
 
     /**
@@ -189,56 +187,6 @@ public class Examples {
             System.out.println("Undefined math operator where it should be one of +, -, /, or *");
         } else {
             System.out.println("Result is " + result);
-        }
-    }
-
-    public void displayProgramSevenAnalysis() {
-        /*
-        Problem definition:
-        *******************
-        Find the sum of all the elements in an array
-        */
-
-        // Inputs => assume they have been entered via the user
-        int dataSize = 10;
-        int data[] = { 1, 5, 10, 2, 3, 7, 6, 4, 8, 9 };
-
-        // Processing
-        int sum = 0;
-        for (int cursor = 0; cursor < dataSize; cursor++) {
-            sum += data[cursor];
-        }
-
-        // Outputs
-        System.out.println("Sum is " + sum);
-    }
-
-    public void displayProgramEightAnalysis() {
-        /*
-        Problem definition:
-        *******************
-        Check if a value do exist in an array or not
-        */
-
-        // Inputs => assume they have been entered via the user
-        int valueToBeSearched = 3;
-        int dataSize = 10;
-        int data[] = { 1, 5, 10, 2, 3, 7, 6, 4, 8, 9 };
-
-        // Processing
-        boolean valueToBeSearchedExisted = false;
-        for (int cursor = 0; cursor < dataSize; cursor++) {
-            if (data[cursor] == valueToBeSearched) {
-                valueToBeSearchedExisted = true;
-                break;
-            }
-        }
-
-        // Outputs
-        if (valueToBeSearchedExisted) {
-            System.out.println(valueToBeSearched + " do exist ");
-        } else {
-            System.out.println(valueToBeSearched + " do not exist ");
         }
     }
 
