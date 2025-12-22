@@ -5,8 +5,6 @@ public class Examples {
 
     public static void main(String[] args) {
 
-        //System.out.println("Hello world!");
-
         Examples examples = new Examples();
 
         /** Move to here later and comment/uncomment one-function-call by one */
