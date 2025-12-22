@@ -10,8 +10,6 @@ function launcher() {
     //displayProgramFourAnalysis();
     //displayProgramFiveAnalysis();
     //displayProgramSixAnalysis();
-    //displayProgramSevenAnalysis();
-    //displayProgramEightAnalysis();
 }
 
 /**
@@ -184,56 +182,6 @@ function displayProgramSixAnalysis() {
         console.log("Undefined math operator where it should be one of +, -, /, or *");
     } else {
         console.log("Result is " + result);
-    }
-}
-
-function displayProgramSevenAnalysis() {
-    /*
-    Problem definition:
-    *******************
-    Find the sum of all the elements in an array
-    */
-
-    // Inputs => assume they have been entered via the user
-    var dataSize = 10;
-    var data = new Array( 1, 5, 10, 2, 3, 7, 6, 4, 8, 9 );
-
-    // Processing
-    var sum = 0;
-    for (var cursor = 0; cursor < dataSize; cursor++) {
-        sum += data[cursor];
-    }
-
-    // Outputs
-    console.log("Sum is " + sum);
-}
-
-function displayProgramEightAnalysis() {
-    /*
-    Problem definition:
-    *******************
-    Check if a value do exist in an array or not
-    */
-
-    // Inputs => assume they have been entered via the user
-    var valueToBeSearched = 3;
-    var dataSize = 10;
-    var data = new Array( 1, 5, 10, 2, 3, 7, 6, 4, 8, 9 );
-
-    // Processing
-    var valueToBeSearchedExisted = false;
-    for (var cursor = 0; cursor < dataSize; cursor++) {
-        if (data[cursor] == valueToBeSearched) {
-            valueToBeSearchedExisted = true;
-            break;
-        }
-    }
-
-    // Outputs
-    if (valueToBeSearchedExisted) {
-        console.log(valueToBeSearched + " do exist ");
-    } else {
-        console.log(valueToBeSearched + " do not exist ");
     }
 }
 ```
