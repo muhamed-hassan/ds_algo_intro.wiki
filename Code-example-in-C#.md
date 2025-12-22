@@ -16,8 +16,6 @@ public class Examples {
         //examples.DisplayProgramFourAnalysis();
         //examples.DisplayProgramFiveAnalysis();
         //examples.DisplayProgramSixAnalysis();
-        //examples.DisplayProgramSevenAnalysis();
-        //examples.DisplayProgramEightAnalysis();
     }
 
     /**
@@ -189,56 +187,6 @@ public class Examples {
             Console.WriteLine("Undefined math operator where it should be one of +, -, /, or *");
         } else {
             Console.WriteLine("Result is " + result);
-        }
-    }
-
-    public void DisplayProgramSevenAnalysis() {
-        /*
-        Problem definition:
-        *******************
-        Find the sum of all the elements in an array
-        */
-
-        // Inputs => assume they have been entered via the user
-        int dataSize = 10;
-        int[] data = { 1, 5, 10, 2, 3, 7, 6, 4, 8, 9 };
-
-        // Processing
-        int sum = 0;
-        for (int cursor = 0; cursor < dataSize; cursor++) {
-            sum += data[cursor];
-        }
-
-        // Outputs
-        Console.WriteLine("Sum is " + sum);
-    }
-
-    public void DisplayProgramEightAnalysis() {
-        /*
-        Problem definition:
-        *******************
-        Check if a value do exist in an array or not
-        */
-
-        // Inputs => assume they have been entered via the user
-        int valueToBeSearched = 3;
-        int dataSize = 10;
-        int[] data = { 1, 5, 10, 2, 3, 7, 6, 4, 8, 9 };
-
-        // Processing
-        bool valueToBeSearchedExisted = false;
-        for (int cursor = 0; cursor < dataSize; cursor++) {
-            if (data[cursor] == valueToBeSearched) {
-                valueToBeSearchedExisted = true;
-                break;
-            }
-        }
-
-        // Outputs
-        if (valueToBeSearchedExisted) {
-            Console.WriteLine(valueToBeSearched + " do exist ");
-        } else {
-            Console.WriteLine(valueToBeSearched + " do not exist ");
         }
     }
 
