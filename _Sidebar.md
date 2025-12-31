@@ -1,1 +1,1 @@
-### [Other vague things 🦄 that are made by scientists 🤡 🏳️‍🌈 that are still under discover 😱](https://github.com/muhamed-hassan/ds_algo_intro/wiki/VAGUE-THINGS)
+### [Other vague things 🦄 that are made by scientists 🤡 🏳️‍🌈 that are still under discovery 😱](https://github.com/muhamed-hassan/ds_algo_intro/wiki/VAGUE-THINGS)
