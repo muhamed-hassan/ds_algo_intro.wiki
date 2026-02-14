@@ -10,9 +10,11 @@
 
 * Think about abstraction from external libraries as a black box who has a expected certain input and expected certain output to do the job.
 
-### [Life example](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
+***
 
-I had to make a generic http-client that works with common http-verbs to fit certain use cases where you can plug-in that easy interface of http-client within android-application to communicate with the backend effectively or within a scheduled-job component in the backend. This result in centralized control and less code in the future for re-use as an abstracted http-client within a certain project.
+# [Life example:](https://github.com/muhamed-hassan/java-http-client)
+
+I made a generic http-client that works with common http-verbs to fit certain use cases where you can plug-in that easy interface of http-client within android-application to communicate with the backend effectively or within a scheduled-job component in the backend. This results in centralized control and less code in the future for re-use as an abstracted http-client within a certain project.
 
 ***
 ***
