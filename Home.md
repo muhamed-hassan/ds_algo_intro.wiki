@@ -23,8 +23,6 @@
   - [Keep it simple, stupid](https://en.wikipedia.org/wiki/KISS_principle)
   - [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns)
 
-* [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
-
 * What is a [lab](https://en.wikipedia.org/wiki/Laboratory)?
 
 * What is a [lab notebook](https://en.wikipedia.org/wiki/Lab_notebook)?
