@@ -24,6 +24,11 @@ Happy learning 😉
 * Lesson 4
   - [Data types](https://en.wikipedia.org/wiki/List_of_data_structures#Data_types)
     - [Primitive types](https://en.wikipedia.org/wiki/Primitive_type)
+      - [Integer number data type](https://en.wikipedia.org/wiki/Integer_(computer_science))
+      - [Decimal number data type](https://en.wikipedia.org/wiki/Decimal_data_type)
+      - [Text data type](https://en.wikipedia.org/wiki/String_(computer_science))
+      - [Character data type](https://en.wikipedia.org/wiki/Character_(computing))
+      - [Boolean data type](https://en.wikipedia.org/wiki/Boolean_data_type)
       - [Enumerated data type](https://en.wikipedia.org/wiki/Enumerated_type)
     - [Composite types](https://en.wikipedia.org/wiki/Composite_type)
       - [Record data type](https://en.wikipedia.org/wiki/Record_(computer_science))
