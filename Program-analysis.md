@@ -4,7 +4,7 @@ A basic way of thinking to write simple small programs, then this way will grow 
 
 [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle) and [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) methodologies are used during coding the below examples for better analysis and easy way of thinking to start writing clean code later.
 
-Code example in [C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-example-in-CPP), [Java](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-example-in-Java), [C#](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-example-in-C%23) and [JavaScript](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-example-in-JavaScript).
+Code example in [C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-example-in-CPP).
 
 ***
 ***
