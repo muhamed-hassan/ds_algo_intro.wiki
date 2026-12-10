@@ -4,14 +4,14 @@ A basic way of thinking to write simple small programs, then this way will grow 
 
 [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle) and [separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) methodologies are used during coding the below examples for better analysis and easy way of thinking to start writing clean code later.
 
-Code example in [C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-example-in-CPP).
-
 ***
 ***
 
 # Used algorithm (applied logical steps) to solve the given problem: 
 
-### Applied logical steps on example 1 `displayProgramOneAnalysis()`:
+### Applied logical steps on example 1:
+
+Write a program that asks the user to enter the radius of a circle and then computes and displays the circle's area and circumference.
 
 * [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
   - receive the value of `radius` as a positive [**decimal fraction number**](https://en.wikipedia.org/wiki/Decimal#Decimal_fractions) that will be stored later in a variable that is defined as a [**decimal fraction number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
@@ -31,7 +31,9 @@ Code example in [C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-
 
 ***
 
-### Applied logical steps on example 2 `displayProgramTwoAnalysis()`:
+### Applied logical steps on example 2:
+
+Write a program that reads a mile from the console, and converts it to kilometers, and displays the result.
 
 * [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
   - receive the value of `miles` as a positive [**integer number**](https://en.wikipedia.org/wiki/Integer) that will be stored later in a variable that is defined as an [**integer number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
@@ -45,7 +47,9 @@ Code example in [C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-
 
 ***
 
-### Applied logical steps on example 3 `displayProgramThreeAnalysis()`:
+### Applied logical steps on example 3:
+
+Write a program that reads the balance and the annual percentage interest rate and displays the interest for the next month.
 
 * [1] Assuming the inputs are received from the user from `some sort of input-mechanism` to the computer as [the console](https://en.wikipedia.org/wiki/Console_application) for instance in our simple scenarios
   - receive the value of `balance` as a positive [**integer number**](https://en.wikipedia.org/wiki/Integer) that will be stored later in a variable that is defined as an [**integer number**](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Fundamental-built%E2%80%90in-data-types)
@@ -61,6 +65,23 @@ Code example in [C++](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Code-
   - display "The interest is computedValueOfInterest"
 
 ***
+
+# Remaining unsolved examples:
+
+* Write a program to print your income after taxes, assuming:
+  - Gross salary $78,000
+  - Social security tax 7.5% on the first $58,000 of income
+  - Federal tax is $3,000 PLUS 28% of all income over $30,000
+  - State tax is 10% of gross salary
+
+* Write a program to print:
+  - Grade A for exam percentage greater than or equal 90,
+  - Grade B for scores in the range of 80 to 89,
+  - Grade C for scores in the range of 70 to 79,
+  - Grade D for scores in the range of 60 to 69,
+  - Grade F for all other grades
+
+* Write a program to simulate a simple calculator that includes those operations (+, -, /, *).
 
 The rest is left as a homework for practice purposes. Just follow the used pattern in the previous examples of analyzing the requirements of the application in order to write its corresponding program. No need to rush. 😇 💪 
 
